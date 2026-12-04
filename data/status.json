@@ -1,0 +1,30 @@
+{
+ "mis_a_jour": "2026-12-04T16:08:07+01:00",
+ "sources": {
+  "ods_haute_garonne": {
+   "passage": "2026-12-04T16:08:07+01:00",
+   "nb": 0,
+   "erreur": null
+  },
+  "openagenda": {
+   "passage": "2026-12-04T16:08:09+01:00",
+   "nb": 7,
+   "erreur": null
+  },
+  "taquin": {
+   "passage": "2026-12-04T16:08:24+01:00",
+   "nb": 1,
+   "erreur": null
+  },
+  "metropole": {
+   "passage": "2026-12-04T16:08:25+01:00",
+   "nb": 5,
+   "erreur": null
+  },
+  "recurrence": {
+   "passage": "2026-12-04T16:09:28+01:00",
+   "nb": 40,
+   "erreur": null
+  }
+ }
+}

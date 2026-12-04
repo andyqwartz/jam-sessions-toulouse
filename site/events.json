@@ -1,0 +1,788 @@
+[
+ {
+  "id": "dd461ead7dc6fba6ec04b8309fa08f4e6db1fca2",
+  "titre": "SESILHA [sésilio] : Prenez vos instruments, quels qu’il soient !",
+  "debut": "2026-12-04T18:30:00+01:00",
+  "fin": "2026-12-04T20:00:00+01:00",
+  "lieu": "COMDT",
+  "adresse": "5 Rue du Pont de Tounis, 31000 Toulouse",
+  "styles": [
+   "occitan"
+  ],
+  "type": "session_trad",
+  "prix": null,
+  "url": "https://metropole.toulouse.fr/agenda/sesilha-sesilio-prenez-vos-instruments-quels-quil-soient",
+  "source": "metropole",
+  "confirme": true
+ },
+ {
+  "id": "30bf6119075cb39bcef80375e4628083935f2ed8",
+  "titre": "Jam session du dimanche",
+  "debut": "2026-12-06T20:00:00+01:00",
+  "fin": null,
+  "lieu": "Pirouette",
+  "adresse": "1 rue Marthe Varsi, 31300 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "a8d7ff1967401303b7966a775e5c44f94a5f59bb",
+  "titre": "Scène ouverte du dimanche",
+  "debut": "2026-12-06T20:00:00+01:00",
+  "fin": null,
+  "lieu": "Ô Bohem",
+  "adresse": "138 grande rue Saint-Michel, 31000 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "scene_ouverte",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "9b4b9ed7c998ffb1c119601d91d91fdffdb504f9",
+  "titre": "Jam, scène ouverte tous styles",
+  "debut": "2026-12-09T20:30:00+01:00",
+  "fin": null,
+  "lieu": "Le Chorus",
+  "adresse": "144 avenue de Muret, 31300 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": "https://allevents.in/toulouse/jam-sc%C3%A8ne-ouverte/200030830083532",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "8798c430de7d99cf5883cba0d874763ecd4dc0c2",
+  "titre": "COLLECTIF FÔM - JAM #4 [Multi-styles]",
+  "debut": "2026-12-09T21:00:00+01:00",
+  "fin": "2026-12-09T23:00:00+01:00",
+  "lieu": "Le Taquin",
+  "adresse": "23 rue des Amidonniers, 31000 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": "https://www.le-taquin.fr/programmation/collectif-fom-jam3-2-2/?wcs_timestamp=1796850000",
+  "source": "taquin",
+  "confirme": true
+ },
+ {
+  "id": "91619b9c8b5bb4f831a7d3e98bd7c6fec4ab7f1a",
+  "titre": "Scène Ouverte JAZZ",
+  "debut": "2026-12-10T19:00:00+01:00",
+  "fin": "2026-12-10T22:00:00+01:00",
+  "lieu": "Le Labo (MJC)",
+  "adresse": "20 avenue de toulouse 31320 Castanet-Tolosan",
+  "styles": [
+   "jazz"
+  ],
+  "type": "scene_ouverte",
+  "prix": "Participation libre, mais nécessaire",
+  "url": "https://openagenda.com/castanet-tolosan/events/22055158_scene-ouverte-jazz-4390674",
+  "source": "openagenda",
+  "confirme": true
+ },
+ {
+  "id": "c07cd35ecc2cf7d205e058f2f09790b8e54348a4",
+  "titre": "Jazz session et scène ouverte",
+  "debut": "2026-12-10T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Ô Boudu Pont",
+  "adresse": null,
+  "styles": [
+   "jazz"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "d94952bd4c25ab96a0b222cfd7f252575c90b0b9",
+  "titre": "REsoNANces - Scène ouverte",
+  "debut": "2026-12-12T18:00:00+01:00",
+  "fin": "2026-12-12T22:00:00+01:00",
+  "lieu": "Centre culturel Renan",
+  "adresse": "5 chemin d'Audibert 31200 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "scene_ouverte",
+  "prix": "Gratuit",
+  "url": "https://openagenda.com/toulouse-centres-culturels/events/76844665_resonances-scene-ouverte",
+  "source": "openagenda",
+  "confirme": true
+ },
+ {
+  "id": "987f443b16b9b0e89fa6def03b2b82ff0715ac44",
+  "titre": "Jam session du dimanche",
+  "debut": "2026-12-13T20:00:00+01:00",
+  "fin": null,
+  "lieu": "Pirouette",
+  "adresse": "1 rue Marthe Varsi, 31300 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "22ccc6317127b7f43ad4cd22be6fea821ff2f287",
+  "titre": "Scène ouverte du dimanche",
+  "debut": "2026-12-13T20:00:00+01:00",
+  "fin": null,
+  "lieu": "Ô Bohem",
+  "adresse": "138 grande rue Saint-Michel, 31000 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "scene_ouverte",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "51b73e15f50057b76b13d24c039bd8e7534a9609",
+  "titre": "Jam, scène ouverte tous styles",
+  "debut": "2026-12-16T20:30:00+01:00",
+  "fin": null,
+  "lieu": "Le Chorus",
+  "adresse": "144 avenue de Muret, 31300 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": "https://allevents.in/toulouse/jam-sc%C3%A8ne-ouverte/200030830083532",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "0794275331b63897de1996ca7b5b3b7d3a485ee9",
+  "titre": "Jam Jazz",
+  "debut": "2026-12-17T19:00:00+01:00",
+  "fin": "2026-12-17T22:00:00+01:00",
+  "lieu": "Le Grenier, 16 bis avenue de Toulouse - 31320 Castanet Tolosan",
+  "adresse": "16 bis avenue de Toulouse - 31320 Castanet Tolosan",
+  "styles": [
+   "jazz"
+  ],
+  "type": "jam",
+  "prix": "Gratuit",
+  "url": "https://openagenda.com/castanet-tolosan/events/12922453_jam-jazz-1854920",
+  "source": "openagenda",
+  "confirme": true
+ },
+ {
+  "id": "bf755232721c6e16c5e31536621b4a1ce4d0152f",
+  "titre": "Jazz session et scène ouverte",
+  "debut": "2026-12-17T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Ô Boudu Pont",
+  "adresse": null,
+  "styles": [
+   "jazz"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "9ccd17bc4c5585e583fe7f234fb08fc37e816de2",
+  "titre": "Jam' Irlande",
+  "debut": "2026-12-18T20:00:00+01:00",
+  "fin": "2026-12-18T23:00:00+01:00",
+  "lieu": "Le Grenier, 16 bis avenue de Toulouse - 31320 Castanet Tolosan",
+  "adresse": "16 bis avenue de Toulouse - 31320 Castanet Tolosan",
+  "styles": [
+   "irlandais"
+  ],
+  "type": "jam",
+  "prix": "Gratuit",
+  "url": "https://openagenda.com/castanet-tolosan/events/69666466_jam-irlande",
+  "source": "openagenda",
+  "confirme": true
+ },
+ {
+  "id": "022b0a1f48942e8edab6dc8ef10f634dfa97d23d",
+  "titre": "Jam session du dimanche",
+  "debut": "2026-12-20T20:00:00+01:00",
+  "fin": null,
+  "lieu": "Pirouette",
+  "adresse": "1 rue Marthe Varsi, 31300 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "0caf9ba63f5a6c03f71e387bc3ec06bb86029ef1",
+  "titre": "Scène ouverte du dimanche",
+  "debut": "2026-12-20T20:00:00+01:00",
+  "fin": null,
+  "lieu": "Ô Bohem",
+  "adresse": "138 grande rue Saint-Michel, 31000 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "scene_ouverte",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "094e6015b2d88b8ad00da30dd6123190c0827421",
+  "titre": "Jam, scène ouverte tous styles",
+  "debut": "2026-12-23T20:30:00+01:00",
+  "fin": null,
+  "lieu": "Le Chorus",
+  "adresse": "144 avenue de Muret, 31300 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": "https://allevents.in/toulouse/jam-sc%C3%A8ne-ouverte/200030830083532",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "c6e2b3a5e75704d2bb1d6e66f5f4068778741126",
+  "titre": "Nuit de la Pleine Lune, scène ouverte",
+  "debut": "2026-12-24T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Cave Poésie René Gouzenne",
+  "adresse": "71 rue du Taur, 31000 Toulouse",
+  "styles": [
+   "pluridisciplinaire"
+  ],
+  "type": "scene_ouverte",
+  "prix": "4 €",
+  "url": "https://www.cave-poesie.com/nuit-de-la-pleine-lune/",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "c16737f53792b2789c6b53069c14c5f252b2b484",
+  "titre": "Jazz session et scène ouverte",
+  "debut": "2026-12-24T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Ô Boudu Pont",
+  "adresse": null,
+  "styles": [
+   "jazz"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "193193c7a6cdd5dfdaff619a0e59819c318343f5",
+  "titre": "Jam session du dimanche",
+  "debut": "2026-12-27T20:00:00+01:00",
+  "fin": null,
+  "lieu": "Pirouette",
+  "adresse": "1 rue Marthe Varsi, 31300 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "59899a20cdfd079c089fefd0a4ef02cc6389f9fd",
+  "titre": "Scène ouverte du dimanche",
+  "debut": "2026-12-27T20:00:00+01:00",
+  "fin": null,
+  "lieu": "Ô Bohem",
+  "adresse": "138 grande rue Saint-Michel, 31000 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "scene_ouverte",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "006c0f9ff438626deb969f95bc2e429adb5e9632",
+  "titre": "Jam, scène ouverte tous styles",
+  "debut": "2026-12-30T20:30:00+01:00",
+  "fin": null,
+  "lieu": "Le Chorus",
+  "adresse": "144 avenue de Muret, 31300 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": "https://allevents.in/toulouse/jam-sc%C3%A8ne-ouverte/200030830083532",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "edde174f8f45427e21d3c0b486bf4e7cc03a555e",
+  "titre": "Jazz session et scène ouverte",
+  "debut": "2026-12-31T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Ô Boudu Pont",
+  "adresse": null,
+  "styles": [
+   "jazz"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "745b378cb1a351f57022754529dae330d11c623f",
+  "titre": "Sesilha, session occitane acoustique",
+  "debut": "2027-01-01T18:30:00+01:00",
+  "fin": null,
+  "lieu": "COMDT",
+  "adresse": "5 rue du Pont de Tounis, 31000 Toulouse",
+  "styles": [
+   "trad",
+   "occitan"
+  ],
+  "type": "session_trad",
+  "prix": "gratuit",
+  "url": "https://www.comdt.org/evenement/sesilha/",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "058479751e69afc0808db2521e88cd49a46a1010",
+  "titre": "Jam session du dimanche",
+  "debut": "2027-01-03T20:00:00+01:00",
+  "fin": null,
+  "lieu": "Pirouette",
+  "adresse": "1 rue Marthe Varsi, 31300 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "3683628136827b928afde877ea02f564c548bea6",
+  "titre": "Scène ouverte du dimanche",
+  "debut": "2027-01-03T20:00:00+01:00",
+  "fin": null,
+  "lieu": "Ô Bohem",
+  "adresse": "138 grande rue Saint-Michel, 31000 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "scene_ouverte",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "b5c52604dbd4ff7ee126b5d34d67601b2c44a7d1",
+  "titre": "Jam, scène ouverte tous styles",
+  "debut": "2027-01-06T20:30:00+01:00",
+  "fin": null,
+  "lieu": "Le Chorus",
+  "adresse": "144 avenue de Muret, 31300 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": "https://allevents.in/toulouse/jam-sc%C3%A8ne-ouverte/200030830083532",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "d37de9233010282f10147bc0274d95931c788832",
+  "titre": "Blues Jam de la Toulouse Blues Society",
+  "debut": "2027-01-07T20:00:00+01:00",
+  "fin": null,
+  "lieu": "Le Biergarten",
+  "adresse": "18 allée des Champs Pinsons, 31650 Saint-Orens-de-Gameville",
+  "styles": [
+   "blues",
+   "rock"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": "https://toulousebluessociety.com/",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "b8477ad6bfd9c957648ec88cd2fd83a2bcf2fe09",
+  "titre": "Music'Halle, jam session jazz",
+  "debut": "2027-01-07T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Le Taquin",
+  "adresse": "23 rue des Amidonniers, 31000 Toulouse",
+  "styles": [
+   "jazz"
+  ],
+  "type": "jam",
+  "prix": "entrée libre",
+  "url": "https://www.le-taquin.fr/programmation/music-halle-et-synchro-jam-session/",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "5b4ad63eaf0808c3c0775441b6fb6b1b2af05bc4",
+  "titre": "Jazz session et scène ouverte",
+  "debut": "2027-01-07T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Ô Boudu Pont",
+  "adresse": null,
+  "styles": [
+   "jazz"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "9e3bec216995a30e5f1dfc67cad3234b675d9503",
+  "titre": "Jam session du dimanche",
+  "debut": "2027-01-10T20:00:00+01:00",
+  "fin": null,
+  "lieu": "Pirouette",
+  "adresse": "1 rue Marthe Varsi, 31300 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "3df91573e3b3917b2292c946de773a11c4c24d77",
+  "titre": "Scène ouverte du dimanche",
+  "debut": "2027-01-10T20:00:00+01:00",
+  "fin": null,
+  "lieu": "Ô Bohem",
+  "adresse": "138 grande rue Saint-Michel, 31000 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "scene_ouverte",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "15e749966c7f5e08ed35047bcb20daa51d5f4bf8",
+  "titre": "Jam, scène ouverte tous styles",
+  "debut": "2027-01-13T20:30:00+01:00",
+  "fin": null,
+  "lieu": "Le Chorus",
+  "adresse": "144 avenue de Muret, 31300 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": "https://allevents.in/toulouse/jam-sc%C3%A8ne-ouverte/200030830083532",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "943eec470ac705c54784c2d3bd966710670a1032",
+  "titre": "Collectif FÔM, jam en mixité choisie",
+  "debut": "2027-01-13T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Le Taquin",
+  "adresse": "23 rue des Amidonniers, 31000 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": "gratuit",
+  "url": "https://www.le-taquin.fr/concerts-a-venir/",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "5dd9d32a509ed1a7fd3e8315d5b2c954f6e43bf3",
+  "titre": "Jazz session et scène ouverte",
+  "debut": "2027-01-14T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Ô Boudu Pont",
+  "adresse": null,
+  "styles": [
+   "jazz"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "c2e5bef7b0fa1bd6179d4bcf4fd5809f379bbad3",
+  "titre": "Jam session du dimanche",
+  "debut": "2027-01-17T20:00:00+01:00",
+  "fin": null,
+  "lieu": "Pirouette",
+  "adresse": "1 rue Marthe Varsi, 31300 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "31ce14354bcaa2038807a6de9509a3414b44fa70",
+  "titre": "Scène ouverte du dimanche",
+  "debut": "2027-01-17T20:00:00+01:00",
+  "fin": null,
+  "lieu": "Ô Bohem",
+  "adresse": "138 grande rue Saint-Michel, 31000 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "scene_ouverte",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "3c14f8fb2eff85e60b8933e1c32f6bb99ef66f2a",
+  "titre": "Jam, scène ouverte tous styles",
+  "debut": "2027-01-20T20:30:00+01:00",
+  "fin": null,
+  "lieu": "Le Chorus",
+  "adresse": "144 avenue de Muret, 31300 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": "https://allevents.in/toulouse/jam-sc%C3%A8ne-ouverte/200030830083532",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "ce96ccf882288a291ce2e22dd0d702aab43575af",
+  "titre": "Jazz session et scène ouverte",
+  "debut": "2027-01-21T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Ô Boudu Pont",
+  "adresse": null,
+  "styles": [
+   "jazz"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "89df5933021a6bfb17b4fd384e68aa077ff69ed0",
+  "titre": "Nuit de la Pleine Lune, scène ouverte",
+  "debut": "2027-01-22T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Cave Poésie René Gouzenne",
+  "adresse": "71 rue du Taur, 31000 Toulouse",
+  "styles": [
+   "pluridisciplinaire"
+  ],
+  "type": "scene_ouverte",
+  "prix": "4 €",
+  "url": "https://www.cave-poesie.com/nuit-de-la-pleine-lune/",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "9f3e3027c3c8e9f69ff1db410dc2c612edcbd4f1",
+  "titre": "Nuit de la lecture - Scène ouverte musicale",
+  "debut": "2027-01-23T14:30:00+01:00",
+  "fin": "2027-01-23T16:30:00+01:00",
+  "lieu": "Médiathèque José Cabanis",
+  "adresse": "1 All Jacques Chaban-Delmas, 31500 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "scene_ouverte",
+  "prix": null,
+  "url": "https://openagenda.com/bibliotheques-de-toulouse/events/49418965_nuit-de-la-lecture-scene-ouverte-musicale",
+  "source": "openagenda",
+  "confirme": true
+ },
+ {
+  "id": "06ee29b2db9cb11ee9b7d26d6c42b6fc386d9b0f",
+  "titre": "Nuit de la lecture - Scène ouverte musicale",
+  "debut": "2027-01-24T14:30:00+01:00",
+  "fin": "2027-01-24T16:30:00+01:00",
+  "lieu": "Médiathèque José Cabanis",
+  "adresse": "1 All Jacques Chaban-Delmas, 31500 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "scene_ouverte",
+  "prix": null,
+  "url": "https://openagenda.com/bibliotheques-de-toulouse/events/67272929_nuit-de-la-lecture-scene-ouverte-musicale-4309873",
+  "source": "openagenda",
+  "confirme": true
+ },
+ {
+  "id": "8f99175181e0b717f572a186a7ec517d7c254c9a",
+  "titre": "Jam session du dimanche",
+  "debut": "2027-01-24T20:00:00+01:00",
+  "fin": null,
+  "lieu": "Pirouette",
+  "adresse": "1 rue Marthe Varsi, 31300 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "a7c7b25122cf2e8923944beb53602533767fb063",
+  "titre": "Scène ouverte du dimanche",
+  "debut": "2027-01-24T20:00:00+01:00",
+  "fin": null,
+  "lieu": "Ô Bohem",
+  "adresse": "138 grande rue Saint-Michel, 31000 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "scene_ouverte",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "886c31cc08e0e57ca9f020c71d90d372eb2dee39",
+  "titre": "Soirée conviviale Émergences",
+  "debut": "2027-01-26T18:30:00+01:00",
+  "fin": "2027-01-26T20:00:00+01:00",
+  "lieu": "Centre culturel Soupetard",
+  "adresse": "63 Chemin de Heredia, 31500 Toulouse, France",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": "Entrée libre",
+  "url": "https://openagenda.com/toulouse-centres-culturels/events/54273536_soiree-conviviale-emergences",
+  "source": "openagenda",
+  "confirme": true
+ },
+ {
+  "id": "e7442d28e2f0bd49ecd7f291cc6537cae05236bf",
+  "titre": "Jam, scène ouverte tous styles",
+  "debut": "2027-01-27T20:30:00+01:00",
+  "fin": null,
+  "lieu": "Le Chorus",
+  "adresse": "144 avenue de Muret, 31300 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": "https://allevents.in/toulouse/jam-sc%C3%A8ne-ouverte/200030830083532",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "faaf87ec9776a61362c2a194b0d63b4298fab69f",
+  "titre": "Jazz session et scène ouverte",
+  "debut": "2027-01-28T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Ô Boudu Pont",
+  "adresse": null,
+  "styles": [
+   "jazz"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "9dee37c3f18d6e4ba3c6bc74294cc2fc51bca309",
+  "titre": "Jam session du dimanche",
+  "debut": "2027-01-31T20:00:00+01:00",
+  "fin": null,
+  "lieu": "Pirouette",
+  "adresse": "1 rue Marthe Varsi, 31300 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "8d08cbdb224557d14c833c3804e9bd5e6e2cab3e",
+  "titre": "Scène ouverte du dimanche",
+  "debut": "2027-01-31T20:00:00+01:00",
+  "fin": null,
+  "lieu": "Ô Bohem",
+  "adresse": "138 grande rue Saint-Michel, 31000 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "scene_ouverte",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ }
+]

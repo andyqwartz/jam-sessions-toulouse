@@ -1,0 +1,613 @@
+{
+    "visibility": "domain",
+    "fields": [
+        {
+            "name": "uid",
+            "description": null,
+            "annotations": {},
+            "label": "Identifiant",
+            "type": "text"
+        },
+        {
+            "name": "slug",
+            "description": null,
+            "annotations": {},
+            "label": "Slug",
+            "type": "text"
+        },
+        {
+            "name": "canonicalurl",
+            "description": null,
+            "annotations": {},
+            "label": "Lien vers l'\u00e9v\u00e8nement",
+            "type": "text"
+        },
+        {
+            "name": "title_fr",
+            "description": null,
+            "annotations": {},
+            "label": "Titre",
+            "type": "text"
+        },
+        {
+            "name": "description_fr",
+            "description": null,
+            "annotations": {},
+            "label": "Description",
+            "type": "text"
+        },
+        {
+            "name": "longdescription_fr",
+            "description": null,
+            "annotations": {},
+            "label": "Description longue",
+            "type": "text"
+        },
+        {
+            "name": "conditions_fr",
+            "description": null,
+            "annotations": {},
+            "label": "D\u00e9tail des conditions",
+            "type": "text"
+        },
+        {
+            "name": "keywords_fr",
+            "description": null,
+            "annotations": {},
+            "label": "Mots cl\u00e9s",
+            "type": "text"
+        },
+        {
+            "name": "image",
+            "description": null,
+            "annotations": {
+                "facetsort": "-count"
+            },
+            "label": "Image",
+            "type": "text"
+        },
+        {
+            "name": "imagecredits",
+            "description": null,
+            "annotations": {},
+            "label": "Cr\u00e9dits image",
+            "type": "text"
+        },
+        {
+            "name": "thumbnail",
+            "description": null,
+            "annotations": {
+                "facetsort": "-count"
+            },
+            "label": "Aper\u00e7u",
+            "type": "text"
+        },
+        {
+            "name": "originalimage",
+            "description": null,
+            "annotations": {
+                "facetsort": "-count"
+            },
+            "label": "Image source",
+            "type": "text"
+        },
+        {
+            "name": "updatedat",
+            "description": null,
+            "annotations": {},
+            "label": "Derni\u00e8re mise \u00e0 jour",
+            "type": "datetime"
+        },
+        {
+            "name": "daterange_fr",
+            "description": null,
+            "annotations": {},
+            "label": "R\u00e9sum\u00e9 horaires",
+            "type": "text"
+        },
+        {
+            "name": "firstdate_begin",
+            "description": null,
+            "annotations": {
+                "facet": true
+            },
+            "label": "Premi\u00e8re date - D\u00e9but",
+            "type": "datetime"
+        },
+        {
+            "name": "firstdate_end",
+            "description": null,
+            "annotations": {},
+            "label": "Premi\u00e8re date - Fin",
+            "type": "datetime"
+        },
+        {
+            "name": "lastdate_begin",
+            "description": null,
+            "annotations": {},
+            "label": "Derni\u00e8re date - D\u00e9but",
+            "type": "datetime"
+        },
+        {
+            "name": "lastdate_end",
+            "description": null,
+            "annotations": {},
+            "label": "Derni\u00e8re date - Fin",
+            "type": "datetime"
+        },
+        {
+            "name": "timings",
+            "description": null,
+            "annotations": {},
+            "label": "Horaires d\u00e9taill\u00e9s",
+            "type": "text"
+        },
+        {
+            "name": "accessibility",
+            "description": null,
+            "annotations": {},
+            "label": "Code d'accessibilit\u00e9",
+            "type": "text"
+        },
+        {
+            "name": "accessibility_label_fr",
+            "description": null,
+            "annotations": {},
+            "label": "Accessibilit\u00e9",
+            "type": "text"
+        },
+        {
+            "name": "location_uid",
+            "description": null,
+            "annotations": {},
+            "label": "Identifiant du lieu",
+            "type": "text"
+        },
+        {
+            "name": "location_coordinates",
+            "description": null,
+            "annotations": {},
+            "label": "Coordonn\u00e9es g\u00e9ographiques",
+            "type": "geo_point_2d"
+        },
+        {
+            "name": "location_name",
+            "description": null,
+            "annotations": {
+                "facet": true
+            },
+            "label": "Nom du lieu",
+            "type": "text"
+        },
+        {
+            "name": "location_address",
+            "description": null,
+            "annotations": {},
+            "label": "Adresse",
+            "type": "text"
+        },
+        {
+            "name": "location_district",
+            "description": null,
+            "annotations": {},
+            "label": "Arrondissement",
+            "type": "text"
+        },
+        {
+            "name": "location_insee",
+            "description": null,
+            "annotations": {},
+            "label": "Code INSEE",
+            "type": "text"
+        },
+        {
+            "name": "location_postalcode",
+            "description": null,
+            "annotations": {},
+            "label": "Code postal",
+            "type": "text"
+        },
+        {
+            "name": "location_city",
+            "description": null,
+            "annotations": {
+                "facet": true
+            },
+            "label": "Ville",
+            "type": "text"
+        },
+        {
+            "name": "location_department",
+            "description": null,
+            "annotations": {},
+            "label": "D\u00e9partement",
+            "type": "text"
+        },
+        {
+            "name": "location_region",
+            "description": null,
+            "annotations": {},
+            "label": "R\u00e9gion",
+            "type": "text"
+        },
+        {
+            "name": "location_countrycode",
+            "description": null,
+            "annotations": {},
+            "label": "Pays",
+            "type": "text"
+        },
+        {
+            "name": "location_image",
+            "description": null,
+            "annotations": {},
+            "label": "Image du lieu",
+            "type": "text"
+        },
+        {
+            "name": "location_imagecredits",
+            "description": null,
+            "annotations": {},
+            "label": "Cr\u00e9dits de l'image du lieu",
+            "type": "text"
+        },
+        {
+            "name": "location_phone",
+            "description": null,
+            "annotations": {},
+            "label": "T\u00e9l\u00e9phone du lieu",
+            "type": "text"
+        },
+        {
+            "name": "location_website",
+            "description": null,
+            "annotations": {},
+            "label": "Site web du lieu",
+            "type": "text"
+        },
+        {
+            "name": "location_links",
+            "description": null,
+            "annotations": {},
+            "label": "Liens du lieu",
+            "type": "text"
+        },
+        {
+            "name": "location_tags",
+            "description": null,
+            "annotations": {},
+            "label": "Tags du lieu",
+            "type": "text"
+        },
+        {
+            "name": "location_description_fr",
+            "description": null,
+            "annotations": {},
+            "label": "Description du lieu",
+            "type": "text"
+        },
+        {
+            "name": "location_access_fr",
+            "description": null,
+            "annotations": {},
+            "label": "Acc\u00e8s / Itin\u00e9raire",
+            "type": "text"
+        },
+        {
+            "name": "attendancemode",
+            "description": null,
+            "annotations": {},
+            "label": "\u00c9v\u00e9nement physique ou en ligne",
+            "type": "text"
+        },
+        {
+            "name": "onlineaccesslink",
+            "description": null,
+            "annotations": {},
+            "label": "Lien d'acc\u00e8s en ligne",
+            "type": "text"
+        },
+        {
+            "name": "status",
+            "description": null,
+            "annotations": {},
+            "label": "\u00c9tat de l'\u00e9v\u00e9nement",
+            "type": "text"
+        },
+        {
+            "name": "age_min",
+            "description": null,
+            "annotations": {},
+            "label": "Age minimum",
+            "type": "int"
+        },
+        {
+            "name": "age_max",
+            "description": null,
+            "annotations": {},
+            "label": "Age maximum",
+            "type": "int"
+        },
+        {
+            "name": "originagenda_title",
+            "description": null,
+            "annotations": {},
+            "label": "Agenda d'origine (titre)",
+            "type": "text"
+        },
+        {
+            "name": "originagenda_uid",
+            "description": null,
+            "annotations": {},
+            "label": "Agenda d'origine (uid)",
+            "type": "text"
+        },
+        {
+            "name": "contributor_email",
+            "description": null,
+            "annotations": {},
+            "label": "Contributeur: Email",
+            "type": "text"
+        },
+        {
+            "name": "contributor_contactnumber",
+            "description": null,
+            "annotations": {},
+            "label": "Contributeur: T\u00e9l\u00e9phone",
+            "type": "text"
+        },
+        {
+            "name": "contributor_contactname",
+            "description": null,
+            "annotations": {},
+            "label": "Contributeur: Nom",
+            "type": "text"
+        },
+        {
+            "name": "contributor_contactposition",
+            "description": null,
+            "annotations": {},
+            "label": "Contributeur: Fonction",
+            "type": "text"
+        },
+        {
+            "name": "contributor_organization",
+            "description": null,
+            "annotations": {},
+            "label": "Contributeur: organisation",
+            "type": "text"
+        },
+        {
+            "name": "category",
+            "description": null,
+            "annotations": {},
+            "label": "Cat\u00e9gorie",
+            "type": "text"
+        },
+        {
+            "name": "country_fr",
+            "description": null,
+            "annotations": {},
+            "label": "Nom du pays",
+            "type": "text"
+        },
+        {
+            "name": "registration",
+            "description": null,
+            "annotations": {},
+            "label": "Registration",
+            "type": "text"
+        },
+        {
+            "name": "links",
+            "description": null,
+            "annotations": {},
+            "label": "Liens additionnels",
+            "type": "text"
+        }
+    ],
+    "dataset_id": "evenements-publics",
+    "dataset_uid": "da_9fo8sr",
+    "has_records": true,
+    "features": [
+        "timeserie",
+        "calendar",
+        "analyze",
+        "geo"
+    ],
+    "attachments": [],
+    "alternative_exports": [],
+    "data_visible": true,
+    "metas": {
+        "default": {
+            "title": "L'agenda Cultures en Haute-Garonne (open agenda)",
+            "description": "<p>Les \u00e9v\u00e9nements culturels propos\u00e9s par le Conseil d\u00e9partemental dans toute la Haute-Garonne sont rassembl\u00e9s dans cet agenda. Il\u00a0est structur\u00e9 selon un standard international qui facilite son enrichissement, les \u00e9changes, les rediffusions, le partage et la fr\u00e9quence de mise \u00e0 jour.</p><hr>\n<p>Retrouvez dans cet agenda\u00a0toutes les propositions culturelles en direct\u00a0de la\u00a0<a href=\"https://www.haute-garonne.fr/annuaire/direction-des-arts-vivants-et-visuels-davv\" target=\"_blank\">Direction des arts vivants et visuels</a> (DAVV), des\u00a0<a href=\"http://archives.haute-garonne.fr/\" target=\"_blank\">Archives d\u00e9partementales</a>, de la\u00a0<a href=\"http://media31.mediatheques.fr/\" target=\"_blank\">M\u00e9diath\u00e8que d\u00e9partementale</a> et du\u00a0<a href=\"http://musee-resistance.haute-garonne.fr/fr/index.html\" target=\"_blank\">Mus\u00e9e d\u00e9partemental de la R\u00e9sistance et de la D\u00e9portation</a>.</p><p>Le Conseil d\u00e9partemental vous invite \u00e0 suivre et d\u00e9couvrir toute l'actualit\u00e9 culturelle sur le site\u00a0<a href=\"https://cultures.haute-garonne.fr/\" target=\"_blank\">Haute-Garonne Cultures</a> !\u00a0Vous pouvez \u00e9galement consulter la page Facebook d\u00e9di\u00e9e \u00e0\u00a0<a href=\"https://www.facebook.com/CulturesHG/\" style=\"background-color: rgb(255, 255, 255);\" target=\"_blank\">la culture en Haute-Garonne</a> pour suivre l'essentiel de la programmation artistique et l'actualit\u00e9 de la politique culturelle du D\u00e9partement.</p><p>Toute l'actualit\u00e9 des<a href=\"https://www.facebook.com/archives.hautegaronne/\" target=\"_blank\"> Archives d\u00e9partementales sur Facebook</a>.</p><p>Suivez l'actualit\u00e9 du\u00a0<a href=\"https://www.facebook.com/museeresistance.hautegaronne\" target=\"_blank\">Mus\u00e9e de la R\u00e9sistance sur Facebook</a>.</p><p>D\u00e9couvrez l'actualit\u00e9 du\u00a0<a href=\"https://www.facebook.com/museedelaurignacien1\" target=\"_blank\">Mus\u00e9e Forum de l'Aurignacien sur Facebook</a>.</p>",
+            "theme": [
+                "Culture",
+                "Territoire"
+            ],
+            "keyword": [
+                "Musique",
+                "Th\u00e9\u00e2tre",
+                "Danse",
+                "Exposition",
+                "Visite",
+                "Atelier",
+                "Conf\u00e9rence",
+                "Agenda",
+                "Open agenda",
+                "Tourisme",
+                "Patrimoine"
+            ],
+            "license": "Licence Ouverte v2.0 (Etalab)",
+            "license_url": "https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf",
+            "language": "fr",
+            "modified": "2026-12-04T08:03:04+00:00",
+            "publisher": "Conseil d\u00e9partemental de la Haute-Garonne",
+            "references": null,
+            "attributions": [
+                "Conseil d\u00e9partemental de la Haute-Garonne"
+            ],
+            "update_frequency": "CONT",
+            "bbox": {
+                "type": "Feature",
+                "geometry": {
+                    "coordinates": [
+                        [
+                            [
+                                4.657187992706895,
+                                46.26380898524076
+                            ],
+                            [
+                                0.5519609805196524,
+                                46.26380898524076
+                            ],
+                            [
+                                0.5519609805196524,
+                                42.72162797860801
+                            ],
+                            [
+                                4.657187992706895,
+                                42.72162797860801
+                            ],
+                            [
+                                4.657187992706895,
+                                46.26380898524076
+                            ]
+                        ]
+                    ],
+                    "type": "Polygon"
+                },
+                "properties": {}
+            },
+            "data_processed": "2026-12-04T08:03:04+00:00",
+            "federated": false,
+            "geographic_reference": [
+                "world_fr"
+            ],
+            "geographic_reference_auto": true,
+            "geometry_types": [
+                "Point"
+            ],
+            "metadata_languages": [
+                "fr"
+            ],
+            "metadata_processed": "2026-12-04T08:03:04.411000+00:00",
+            "modified_updates_on_data_change": true,
+            "modified_updates_on_metadata_change": true,
+            "parent_domain": null,
+            "records_count": 3549,
+            "shared_catalog": null,
+            "source_dataset": null,
+            "source_domain": null,
+            "source_domain_address": null,
+            "source_domain_title": null,
+            "territory": [
+                "France"
+            ],
+            "timezone": "Europe/Paris"
+        },
+        "dcat": {
+            "created": null,
+            "issued": null,
+            "creator": "Conseil d\u00e9partemental de la Haute-Garonne",
+            "contributor": null,
+            "contact_name": null,
+            "contact_email": null,
+            "accrualperiodicity": "Quotidienne",
+            "spatial": "D\u00e9partement de la Haute-Garonne",
+            "temporal": null,
+            "granularity": null,
+            "dataquality": null,
+            "publisher_type": "LocalAuthority",
+            "conforms_to": null,
+            "temporal_coverage_start": null,
+            "temporal_coverage_end": null,
+            "accessRights": null,
+            "relation": null
+        },
+        "dcat_ap": {
+            "title": "L'agenda Cultures en Haute-Garonne (open agenda)",
+            "description": "<p>Les \u00e9v\u00e9nements culturels propos\u00e9s par le Conseil d\u00e9partemental dans toute la Haute-Garonne sont rassembl\u00e9s dans cet agenda. Il\u00a0est structur\u00e9 selon un standard international qui facilite son enrichissement, les \u00e9changes, les rediffusions, le partage et la fr\u00e9quence de mise \u00e0 jour.</p><hr>\n<p>Retrouvez dans cet agenda\u00a0toutes les propositions culturelles en direct\u00a0de la\u00a0<a href=\"https://www.haute-garonne.fr/annuaire/direction-des-arts-vivants-et-visuels-davv\" target=\"_blank\">Direction des arts vivants et visuels</a> (DAVV), des\u00a0<a href=\"http://archives.haute-garonne.fr/\" target=\"_blank\">Archives d\u00e9partementales</a>, de la\u00a0<a href=\"http://media31.mediatheques.fr/\" target=\"_blank\">M\u00e9diath\u00e8que d\u00e9partementale</a> et du\u00a0<a href=\"http://musee-resistance.haute-garonne.fr/fr/index.html\" target=\"_blank\">Mus\u00e9e d\u00e9partemental de la R\u00e9sistance et de la D\u00e9portation</a>.</p><p>Le Conseil d\u00e9partemental vous invite \u00e0 suivre et d\u00e9couvrir toute l'actualit\u00e9 culturelle sur le site\u00a0<a href=\"https://cultures.haute-garonne.fr/\" target=\"_blank\">Haute-Garonne Cultures</a> !\u00a0Vous pouvez \u00e9galement consulter la page Facebook d\u00e9di\u00e9e \u00e0\u00a0<a href=\"https://www.facebook.com/CulturesHG/\" style=\"background-color: rgb(255, 255, 255);\" target=\"_blank\">la culture en Haute-Garonne</a> pour suivre l'essentiel de la programmation artistique et l'actualit\u00e9 de la politique culturelle du D\u00e9partement.</p><p>Toute l'actualit\u00e9 des<a href=\"https://www.facebook.com/archives.hautegaronne/\" target=\"_blank\"> Archives d\u00e9partementales sur Facebook</a>.</p><p>Suivez l'actualit\u00e9 du\u00a0<a href=\"https://www.facebook.com/museeresistance.hautegaronne\" target=\"_blank\">Mus\u00e9e de la R\u00e9sistance sur Facebook</a>.</p><p>D\u00e9couvrez l'actualit\u00e9 du\u00a0<a href=\"https://www.facebook.com/museedelaurignacien1\" target=\"_blank\">Mus\u00e9e Forum de l'Aurignacien sur Facebook</a>.</p>",
+            "keyword": [
+                "Musique",
+                "Th\u00e9\u00e2tre",
+                "Danse",
+                "Exposition",
+                "Visite",
+                "Atelier",
+                "Conf\u00e9rence",
+                "Agenda",
+                "Open agenda",
+                "Tourisme",
+                "Patrimoine"
+            ],
+            "publisher_name": "Conseil d\u00e9partemental de la Haute-Garonne",
+            "accrualPeriodicity": "CONT",
+            "theme": [
+                "EDUC"
+            ],
+            "contact_name": "Haute-Garonne Open Data",
+            "contact_email": "opendata@cd31.fr",
+            "publisher_type": "LocalAuthority",
+            "temporal_startDate": null,
+            "temporal_endDate": null,
+            "spatial_bbox": {
+                "type": "Feature",
+                "geometry": {
+                    "coordinates": [
+                        [
+                            [
+                                4.657187992706895,
+                                46.26380898524076
+                            ],
+                            [
+                                0.5519609805196524,
+                                46.26380898524076
+                            ],
+                            [
+                                0.5519609805196524,
+                                42.72162797860801
+                            ],
+                            [
+                                4.657187992706895,
+                                42.72162797860801
+                            ],
+                            [
+                                4.657187992706895,
+                                46.26380898524076
+                            ]
+                        ]
+                    ],
+                    "type": "Polygon"
+                },
+                "properties": {}
+            },
+            "spatial_centroid": {
+                "type": "Feature",
+                "geometry": {
+                    "coordinates": [
+                        2.6045744866132736,
+                        44.492718481924385
+                    ],
+                    "type": "Point"
+                },
+                "properties": {}
+            }
+        },
+        "custom": {
+            "contributeurs-territoriaux": null,
+            "contributeurs-institutionnels": null,
+            "echelon-territorial": "D\u00e9partement"
+        },
+        "dcat_ap_hvd": {
+            "applicable_legislation": null,
+            "hvd_category": null
+        },
+        "semantic": {
+            "classes": null,
+            "properties": null,
+            "rml_mapping": null
+        }
+    }
+}

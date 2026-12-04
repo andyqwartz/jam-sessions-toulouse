@@ -1,0 +1,98 @@
+# Jams récurrentes connues, générées sur 60 jours par scraper/recurring.py.
+# Source de chaque entrée : research/lieux.csv. verifie_le = date de vérification, ou "a_confirmer".
+
+# --- Les quatre entrées d'origine de la spécification ---
+
+- lieu: "COMDT"
+  adresse: "5 rue du Pont de Tounis, 31000 Toulouse"
+  titre: "Sesilha, session occitane acoustique"
+  type: session_trad
+  styles: [trad, occitan]
+  rrule: "FREQ=MONTHLY;BYDAY=1FR"
+  heure: "18:30"
+  prix: "gratuit"
+  url: "https://www.comdt.org/evenement/sesilha/"
+  verifie_le: "2026-12-04"
+  # Attention : la Sesilha de janvier 2027 est le 8 janvier (flux iCal du COMDT), pas le 1er.
+
+- lieu: "Ô Bohem"
+  adresse: "138 grande rue Saint-Michel, 31000 Toulouse"
+  titre: "Scène ouverte du dimanche"
+  type: scene_ouverte
+  styles: [tous]
+  rrule: "FREQ=WEEKLY;BYDAY=SU"
+  heure: "20:00"
+  verifie_le: "a_confirmer"
+
+- lieu: "Ô Boudu Pont"
+  titre: "Jazz session et scène ouverte"
+  type: jam
+  styles: [jazz]
+  rrule: "FREQ=WEEKLY;BYDAY=TH"
+  heure: "21:00"
+  verifie_le: "a_confirmer"
+  # La programmation de décembre 2026 annonce un quiz le jeudi, sans jazz. À valider par Andy.
+
+- lieu: "Cave Poésie René Gouzenne"
+  adresse: "71 rue du Taur, 31000 Toulouse"
+  titre: "Nuit de la Pleine Lune, scène ouverte"
+  type: scene_ouverte
+  styles: [pluridisciplinaire]
+  regle_speciale: "pleine_lune_octobre_juin"
+  heure: "21:00"   # 20:30 dans la spec, 21 h sur https://www.cave-poesie.com/nuit-de-la-pleine-lune/
+  prix: "4 €"
+  url: "https://www.cave-poesie.com/nuit-de-la-pleine-lune/"
+  verifie_le: "a_confirmer"   # heure vérifiée le 2026-12-04, récurrence octobre–juin non vérifiée
+
+# --- Ajouts issus de la recherche du 2026-12-04 ---
+
+- lieu: "Le Taquin"
+  adresse: "23 rue des Amidonniers, 31000 Toulouse"
+  titre: "Music'Halle, jam session jazz"
+  type: jam
+  styles: [jazz]
+  rrule: "FREQ=MONTHLY;BYDAY=1TH"
+  heure: "21:00"
+  prix: "entrée libre"
+  url: "https://www.le-taquin.fr/programmation/music-halle-et-synchro-jam-session/"
+  verifie_le: "2026-12-04"
+
+- lieu: "Le Taquin"
+  adresse: "23 rue des Amidonniers, 31000 Toulouse"
+  titre: "Collectif FÔM, jam en mixité choisie"
+  type: jam
+  styles: [tous]
+  rrule: "FREQ=MONTHLY;BYDAY=2WE"
+  heure: "21:00"
+  prix: "gratuit"
+  url: "https://www.le-taquin.fr/concerts-a-venir/"
+  verifie_le: "2026-12-04"
+
+- lieu: "Le Chorus"
+  adresse: "144 avenue de Muret, 31300 Toulouse"
+  titre: "Jam, scène ouverte tous styles"
+  type: jam
+  styles: [tous]
+  rrule: "FREQ=WEEKLY;BYDAY=WE"
+  heure: "20:30"
+  url: "https://allevents.in/toulouse/jam-sc%C3%A8ne-ouverte/200030830083532"
+  verifie_le: "2026-12-04"
+
+- lieu: "Le Biergarten"
+  adresse: "18 allée des Champs Pinsons, 31650 Saint-Orens-de-Gameville"
+  titre: "Blues Jam de la Toulouse Blues Society"
+  type: jam
+  styles: [blues, rock]
+  rrule: "FREQ=MONTHLY;BYDAY=1TH"
+  heure: "20:00"
+  url: "https://toulousebluessociety.com/"
+  verifie_le: "2026-12-04"
+
+- lieu: "Pirouette"
+  adresse: "1 rue Marthe Varsi, 31300 Toulouse"
+  titre: "Jam session du dimanche"
+  type: jam
+  styles: [tous]
+  rrule: "FREQ=WEEKLY;BYDAY=SU"
+  heure: "20:00"
+  verifie_le: "a_confirmer"
