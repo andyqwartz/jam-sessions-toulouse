@@ -13,7 +13,9 @@
   prix: "gratuit"
   url: "https://www.comdt.org/evenement/sesilha/"
   verifie_le: "2026-12-04"
-  # Attention : la Sesilha de janvier 2027 est le 8 janvier (flux iCal du COMDT), pas le 1er.
+  # Le flux iCal du COMDT donne les vraies dates (8 janvier 2027 et non le 1er) : cette
+  # récurrence ne sert que si la source « comdt » est en panne.
+  remplacee_par: comdt
 
 - lieu: "Ô Bohem"
   adresse: "138 grande rue Saint-Michel, 31000 Toulouse"
@@ -96,3 +98,30 @@
   rrule: "FREQ=WEEKLY;BYDAY=SU"
   heure: "20:00"
   verifie_le: "a_confirmer"
+
+# --- Ajouts du 4 décembre 2026 (signalés par Andy, vérifiés en ligne) ---
+
+- lieu: "Betty Pop's"
+  adresse: "2 place du Ravelin, 31300 Toulouse"
+  titre: "La Jam de Betty Pop's, scène ouverte"
+  type: jam
+  styles: [funk, tous]
+  rrule: "FREQ=WEEKLY;BYDAY=TH"
+  heure: "21:00"
+  prix: "gratuit"
+  url: "https://bettypops.fr/"
+  verifie_le: "2026-12-04"
+  # « Les Jams de Betty Pop's — tous les jeudis à 21h » (programmes du bar, septembre et octobre 2026),
+  # confirmé par les jeudis 29/10, 5/11 et 26/11 annoncés sur Oazis.
+
+- lieu: "Kalimera"
+  adresse: "15 rue de Toul, 31000 Toulouse"
+  titre: "Jam bluegrass (Bluegrassoulet)"
+  type: jam
+  styles: [bluegrass]
+  rrule: "FREQ=MONTHLY;BYDAY=2TH"
+  heure: "19:30"
+  url: "https://france-bluegrass.fr/france-bluegrass-jams.php?bluegrass-jam=134"
+  verifie_le: "2026-12-04"
+  # France Bluegrass : « 2ème jeudi de chaque mois 19h-22h » ; jeudis 8/10 et 12/11/2026 à 19 h 30 annoncés.
+  # Le bar annonce aussi d'autres jams le jeudi (« Kalimerades », 15/10) sans rythme connu : à surveiller.

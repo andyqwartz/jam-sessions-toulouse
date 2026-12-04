@@ -23,9 +23,9 @@ from icalendar import Calendar, Event as VEvent  # noqa: E402
 from scraper import recurring  # noqa: E402
 from scraper.filters import dedoublonner, detecter_styles, detecter_type, garder  # noqa: E402
 from scraper.model import TZ, Event  # noqa: E402
-from scraper.sources import metropole, ods_haute_garonne, openagenda, taquin  # noqa: E402
+from scraper.sources import comdt, metropole, ods_haute_garonne, openagenda, taquin  # noqa: E402
 
-SOURCES = [ods_haute_garonne, openagenda, taquin, metropole]
+SOURCES = [ods_haute_garonne, openagenda, taquin, metropole, comdt]
 JOURS = 60
 DATA = RACINE / "data"
 SITE = RACINE / "site"
@@ -108,7 +108,8 @@ def main() -> int:
 
     recurring.canoniser_lieux(reels)
     reels = dedoublonner(reels)
-    recurrents = recurring.generer(debut, JOURS)
+    ok = {nom for nom, st in statut["sources"].items() if not st["erreur"]}
+    recurrents = recurring.generer(debut, JOURS, sources_ok=ok)
     tous = recurring.fusionner(reels, recurrents)
     tous = sorted(dedoublonner(tous), key=lambda e: (e.debut, e.lieu))
     statut["sources"][recurring.SOURCE] = {

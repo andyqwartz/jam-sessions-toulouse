@@ -10,7 +10,7 @@ from rapidfuzz import fuzz
 
 from scraper.model import Event
 
-INCLURE = ["jam", "boeuf", "scene ouverte", "open mic", "openmic", "sesilha",
+INCLURE = ["jam", "boeuf", "scene ouverte", "open mic", "openmic", "sesilha", "cantada",
            "session irlandaise", "irish session", "bal trad ouvert", "impro collective"]
 EXCLURE = ["jambon", "confiture", "jamboree scout", "slam uniquement", "stand-up", "humour"]
 MOTS_RECHERCHE = ["jam", "jam session", "scène ouverte", "open mic", "session"]
@@ -27,6 +27,7 @@ STYLES = {
     "brésil": ["bresil", "bresilien", "samba", "bossa", "choro"],
     "manouche": ["manouche", "django"],
     "trad": ["trad", "traditionnel", "folk"],
+    "bluegrass": ["bluegrass"],
     "irlandais": ["irlandais", "irlandaise", "irish", "celtique"],
     "occitan": ["occitan", "occitane", "sesilha"],
     "hip-hop": ["hip-hop", "hip hop", "rap"],

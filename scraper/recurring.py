@@ -57,10 +57,15 @@ def _jours(entree: dict, debut: date, fin: date) -> list[date]:
     return [d.date() for d in regles.between(dtstart, datetime.combine(fin, time.max), inc=True)]
 
 
-def generer(debut: date, jours: int = 60, entrees: list[dict] | None = None) -> list[Event]:
+def generer(debut: date, jours: int = 60, entrees: list[dict] | None = None,
+            sources_ok: set[str] | None = None) -> list[Event]:
+    """sources_ok : sources qui ont répondu. Une entrée `remplacee_par: <source>` n'est pas générée
+    quand cette source a répondu, car elle publie déjà les vraies dates (ex. Sesilha du COMDT)."""
     fin = debut + timedelta(days=jours)
     evenements = []
     for e in entrees if entrees is not None else charger():
+        if e.get("remplacee_par") in (sources_ok or set()):
+            continue
         for jour in _jours(e, debut, fin):
             evenements.append(Event(
                 titre=e["titre"],

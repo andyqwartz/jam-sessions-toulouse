@@ -1,5 +1,5 @@
 // Service worker : l'app s'ouvre sans réseau avec la dernière liste connue (spec 8.4).
-const VERSION = "jams-v2";
+const VERSION = "jams-v3";
 const COQUILLE = [
   "./", "index.html", "style.css", "app.js", "logique.mjs", "manifest.webmanifest",
   "fonts/atkinson-next-latin.woff2", "icons/favicon.svg", "icons/icon-192.png", "icons/icon-32.png",

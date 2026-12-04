@@ -6,7 +6,7 @@ export const FAMILLES = [
   { id: "jazz",   nom: "Jazz",            styles: ["jazz", "manouche"] },
   { id: "groove", nom: "Groove et funk",  styles: ["groove", "funk", "soul", "hip-hop", "électro"] },
   { id: "latin",  nom: "Latin et Brésil", styles: ["latin", "brésil"] },
-  { id: "trad",   nom: "Trad et occitan", styles: ["trad", "occitan", "irlandais"] },
+  { id: "trad",   nom: "Trad et occitan", styles: ["trad", "occitan", "irlandais", "bluegrass"] },
   { id: "rock",   nom: "Rock et blues",   styles: ["rock", "blues"] },
   { id: "tous",   nom: "Tous styles",     styles: ["tous", "pluridisciplinaire"] },
 ];

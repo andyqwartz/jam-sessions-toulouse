@@ -100,3 +100,7 @@ test("jourDeSoiree : avant 3 h du matin, la soirée de la veille est encore la s
 test("normaliser rend l'apostrophe typographique identique à l'apostrophe droite", () => {
   assert.equal(normaliser("qu’il"), normaliser("qu'il"));
 });
+
+test("le bluegrass est rangé avec le trad", () => {
+  assert.equal(famille("bluegrass"), "trad");
+});

@@ -52,7 +52,7 @@ Décisions : **intégrée** (dans la v1, section 4 de la spec), **plus tard** (c
 - URL : https://www.comdt.org/evenements/?ical=1
 - Type : flux iCalendar, `robots.txt` permissif.
 - Constat : contient la **Sesilha du 4 décembre 2026 à 18h30** et celle du **8 janvier 2027** (et non du 1er janvier, férié), plus une **Cantada le 17 décembre 20h30**.
-- Décision : **plus tard**, fortement recommandée. Elle donnerait des dates confirmées pour la Sesilha et corrigerait les exceptions (jours fériés) que la règle récurrente ne voit pas.
+- Décision : **intégrée** le 4 décembre 2026 (`scraper/sources/comdt.py`). Quand elle répond, la récurrence Sesilha de `recurring.yaml` (marquée `remplacee_par: comdt`) n'est plus générée.
 
 ---
 

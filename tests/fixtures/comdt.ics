@@ -1,0 +1,369 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//COMDT - ECPv6.18.3.1//NONSGML v1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:COMDT
+X-ORIGINAL-URL:https://www.comdt.org
+X-WR-CALDESC:Évènements pour COMDT
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-Robots-Tag:noindex
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:20250330T010000
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:20251026T010000
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:20260329T010000
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:20261025T010000
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:20270328T010000
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:20271031T010000
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:20280326T010000
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:20281029T010000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Paris:20261204T183000
+DTEND;TZID=Europe/Paris:20261204T183000
+DTSTAMP:20261127T164429Z
+CREATED:20260831T145648Z
+LAST-MODIFIED:20261127T164429Z
+UID:10000269-1796409000-1796409000@www.comdt.org
+SUMMARY:SESILHA
+DESCRIPTION:SESILHA [sésilio] : Prenez vos instruments\, quels qu’ils soient !  \nLes sessions occitanes sont des rencontres conviviales où l’on apprend à l’oreille et où l’on improvise sur du répertoire occitan. \n> Entrée libre \nInspiré des sessions irlandaises et des jams\, le COMDT lance les sesilhas\, des rassemblements acoustiques informels organisés chaque premier vendredi du mois. Les musiciens s’y retrouvent pour partager et transmettre de mémoire un répertoire de musiques traditionnelles occitanes dans une ambiance conviviale\, où chacun peut proposer un morceau ou échanger entre les interprétations. \nOuvertes aux élèves du COMDT\, étudiants et musiciens toulousains de tous horizons\, ces soirées visent à faire découvrir et apprendre ce patrimoine oral\, quel que soit le niveau des participants. Animées par l’équipe enseignante et la documentaliste du centre\, les sessions débutent par la présentation d’archives audiovisuelles et s’enrichiront parfois de soirées thématiques autour d’instruments ou d’artistes invités. \nSUR PLACE : Bar associatif pour se désaltérer* – Nourriture froide acceptée (nous ne fournissons pas les couverts) \n*Pour consommer\, il faut être adhérent·e : au bar (2€) ou au COMDT (15€)
+URL:https://www.comdt.org/evenement/session-trad-2/
+LOCATION:COMDT – Centre Occitan des Musiques et Danses Traditionnelles\, 5 rue du Pont de Tounis\, Toulouse\, 31000\, France
+CATEGORIES:Saison du COMDT
+ATTACH;FMTTYPE=image/jpeg:https://www.comdt.org/wp-content/uploads/2026/08/event-sesilha-1.jpg
+ORGANIZER;CN="COMDT":MAILTO:contact@comdt.org
+GEO:43.597815;1.442105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=COMDT – Centre Occitan des Musiques et Danses Traditionnelles 5 rue du Pont de Tounis Toulouse 31000 France;X-APPLE-RADIUS=500;X-TITLE=5 rue du Pont de Tounis:geo:1.442105,43.597815
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Paris:20261212T140000
+DTEND;TZID=Europe/Paris:20261213T170000
+DTSTAMP:20260709T121822Z
+CREATED:20260709T121208Z
+LAST-MODIFIED:20260709T121822Z
+UID:10000264-1797084000-1797181200@www.comdt.org
+SUMMARY:Stage de musique du Proche-Orient
+DESCRIPTION:Modalité et rythme dans le répertoire du Proche-Orient \navec Nawras Ibrahim \nCe stage propose une immersion dans les musiques du Proche-Orient à travers une approche vivante et accessible\, mêlant transmission orale\, pratique collective et éléments théoriques.\nAu cœur du travail se trouvent le système modal (maqâm)\, les cycles rythmiques (iqa‘at) et leur mise en pratique dans le répertoire traditionnel. Les participants seront amenés à développer leur écoute\, leur sens du rythme et leur compréhension des structures musicales propres à ces traditions. \nLe stage s’articule autour de plusieurs axes :\n● Exploration des maqâms : comprendre les modes\, leurs couleurs et leurs logiques d’enchaînement\n● Travail rythmique : intégration corporelle et musicale des cycles rythmiques\n● Transmission du répertoire : apprentissage oral d’une ou plusieurs pièces\n● Initiation à l’improvisation (taqsim) : développer une expression personnelle à partir des codes traditionnels\nUne attention particulière sera portée à l’interprétation\, au phrasé\, aux ornements et à l’écoute collective. \nOuvert à tous les instruments et aux chanteurs\, ce stage s’adapte au niveau des participants et favorise un espace d’échange\, de créativité et de partage \nNiveau : maîtrise de son instrument (tous instruments\, dont le chant)\nHoraires : samedi 14h à 17h & dimanche 9h30 – 12h30 / 14h – 17h \nD’origine palestinienne\, Nawras Ibrahim (est un musicien passionné\, à la fois oudiste et contrebassiste). Il débute son parcours musical en 2007 en Palestine au sein de l’association Al Kamandjâti\, (où naît et se développe son attachement profond à la musique).\nIl poursuit ensuite sa formation en France au Conservatoire de Bordeaux\, où il se spécialise en contrebasse classique. (Animé par une grande curiosité artistique)\, il explore en parallèle les musiques traditionnelles et développe son travail autour de l’oud.\nEn 2020\, il obtient le Diplôme d’Études Musicales (DEM) en musique traditionnelle\, spécialité arabo-andalouse du Département de musiques traditionnelles du CRR/COMDT\, enrichissant ainsi son univers artistique. (La même année\, il fonde le Trio Zhourate\, un projet né de son désir de faire dialoguer différentes traditions musicales à travers le langage subtil et expressif de l’oud.\nParallèlement\, il est contrebassiste au sein de l’Orchestre du Monde Arabe\, avec lequel il se produit sur différentes scènes européennes.\nTrès engagé dans la transmission et la création\, Nawras Ibrahim est le fondateur et directeur de l’Orchestre Arabe d’Aquitaine\, un ensemble dédié à la valorisation du patrimoine musical arabe et des musiques du monde. Il assure également la direction artistique de la chorale de femmes Châmçe\, contribuant à faire rayonner ces répertoires auprès de publics variés). \nNawras Ibrahim sera en concert samedi 12 novembre avec le groupe Nawras Ibrahim Trio à 20h30 au COMDT + d’infos \n 
+URL:https://www.comdt.org/evenement/stage-de-musique-nawras/
+LOCATION:COMDT – Centre Occitan des Musiques et Danses Traditionnelles\, 5 rue du Pont de Tounis\, Toulouse\, 31000\, France
+CATEGORIES:Stages,Stages de musique
+ATTACH;FMTTYPE=image/jpeg:https://www.comdt.org/wp-content/uploads/2026/06/EVENT-SITE-10.jpg
+ORGANIZER;CN="COMDT":MAILTO:contact@comdt.org
+GEO:43.597815;1.442105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=COMDT – Centre Occitan des Musiques et Danses Traditionnelles 5 rue du Pont de Tounis Toulouse 31000 France;X-APPLE-RADIUS=500;X-TITLE=5 rue du Pont de Tounis:geo:1.442105,43.597815
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Paris:20261212T203000
+DTEND;TZID=Europe/Paris:20261212T203000
+DTSTAMP:20260709T121156Z
+CREATED:20260709T121156Z
+LAST-MODIFIED:20260709T121156Z
+UID:10000263-1797107400-1797107400@www.comdt.org
+SUMMARY:Nawras Ibrahim Trio
+DESCRIPTION:Héritage des Maqâms \navec Salma chant – Nawras Ibrahim oud – Sameh Abulaila percussions \nHéritage des Maqâms est un voyage musical au cœur des traditions du monde arabe\, porté par un trio mêlant oud\, chant et percussions.\nÀ travers un répertoire riche et expressif\, les musiciens explorent la profondeur des maqâms – ces modes musicaux qui façonnent l’identité sonore de la musique orientale – avec des pièces traditionnelles\, des compositions et des moments d’improvisation.\nEntre voix\, cordes et rythmes\, le trio tisse un dialogue sensible et vivant\, invitant le public à une immersion intime dans un héritage musical transmis et réinventé. \nNawras Ibrahim propose un stage de musique du Proche-Orient les 12 & 13 décembre au COMDT + d’infos
+URL:https://www.comdt.org/evenement/nawras-ibrahim-trio/
+LOCATION:COMDT – Centre Occitan des Musiques et Danses Traditionnelles\, 5 rue du Pont de Tounis\, Toulouse\, 31000\, France
+CATEGORIES:Saison du COMDT
+ATTACH;FMTTYPE=image/jpeg:https://www.comdt.org/wp-content/uploads/2026/06/EVENT-SITE-9.jpg
+ORGANIZER;CN="COMDT":MAILTO:contact@comdt.org
+GEO:43.597815;1.442105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=COMDT – Centre Occitan des Musiques et Danses Traditionnelles 5 rue du Pont de Tounis Toulouse 31000 France;X-APPLE-RADIUS=500;X-TITLE=5 rue du Pont de Tounis:geo:1.442105,43.597815
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Paris:20261217T203000
+DTEND;TZID=Europe/Paris:20261217T203000
+DTSTAMP:20261015T151243Z
+CREATED:20260831T143919Z
+LAST-MODIFIED:20261015T151243Z
+UID:10000267-1797539400-1797539400@www.comdt.org
+SUMMARY:CANTADA
+DESCRIPTION:CANTADA [cantado] : Chantez en occitan autour d’un verre !  \nLes cantades sont des soirées pour partager et découvrir des chansons traditionnelles occitanes. \n> Entrée libre \nJusqu’au XIXe siècle\, Toulouse se distinguait par un fort ancrage du chant populaire quotidien\, ce qui amena la municipalité à créer en 1820 la première école gratuite de musique vocale\, ancêtre du Conservatoire. \nPour renouer avec cette tradition\, le COMDT organise chaque troisième vendredi du mois les Cantadas. Inspirés des Cantèras pyrénéennes\, ces rassemblements conviviaux réunissent tous les publics pour chanter ensemble sans distinction entre scène et spectateurs. Cette pratique fait vivre le patrimoine vocal occitan et d’autres traditions\, tout en faisant de l’occitan une langue vivante et festive transmise oralement. \nAnimées par des professionnels et étudiants du COMDT et du CRR\, ces soirées mettent à l’honneur chaque mois un répertoire spécifique. En partenariat avec l’application Ethos\, développée par Benjamin Bouyssou\, et le fonds documentaire du centre\, les événements s’enrichissent progressivement de nouveaux enregistrements traditionnels présentés en ouverture de séance. \nSUR PLACE : Bar associatif pour se désaltérer* – Nourriture froide acceptée (nous ne fournissons pas les couverts) \n*Pour consommer\, il faut être adhérent·e : au bar (2€) ou au COMDT (15€)
+URL:https://www.comdt.org/evenement/cantade-3/
+LOCATION:COMDT – Centre Occitan des Musiques et Danses Traditionnelles\, 5 rue du Pont de Tounis\, Toulouse\, 31000\, France
+CATEGORIES:Saison du COMDT
+ATTACH;FMTTYPE=image/jpeg:https://www.comdt.org/wp-content/uploads/2026/08/event-cantada.jpg
+ORGANIZER;CN="COMDT":MAILTO:contact@comdt.org
+GEO:43.597815;1.442105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=COMDT – Centre Occitan des Musiques et Danses Traditionnelles 5 rue du Pont de Tounis Toulouse 31000 France;X-APPLE-RADIUS=500;X-TITLE=5 rue du Pont de Tounis:geo:1.442105,43.597815
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Paris:20270108T183000
+DTEND;TZID=Europe/Paris:20270108T223000
+DTSTAMP:20261201T142115Z
+CREATED:20261201T113920Z
+LAST-MODIFIED:20261201T142115Z
+UID:10000274-1799433000-1799447400@www.comdt.org
+SUMMARY:SESILHA
+DESCRIPTION:SESILHA [sésilio] : Prenez vos instruments\, quels qu’ils soient !  \nLes sessions trad occitanes sont des rencontres conviviales où l’on apprend à l’oreille et où l’on improvise sur du répertoire occitan. Chacun·e peut lancer un air ; les autres le suivent ou l’apprennent sur le vif\, quel que soit leur niveau.  \nLes sesilhas sont animées par Éline Rivière\, notre documentaliste\, et en alternance par les professeur·es du COMDT.  \n> Entrée libre\, le 1er vendredi du mois | de 18h30 à 22h  \n—– \nSur place\, retrouvez notre bar associatif * – Nourriture froide acceptée (nous ne fournissons pas les couverts) \n*Pour consommer\, il faut être adhérent·e : au bar (2€) ou au COMDT (15€)
+URL:https://www.comdt.org/evenement/sesilha/
+LOCATION:COMDT – Centre Occitan des Musiques et Danses Traditionnelles\, 5 rue du Pont de Tounis\, Toulouse\, 31000\, France
+CATEGORIES:Saison du COMDT
+ATTACH;FMTTYPE=image/png:https://www.comdt.org/wp-content/uploads/2026/11/EVENT-SITE-1.png
+ORGANIZER;CN="COMDT":MAILTO:contact@comdt.org
+GEO:43.597815;1.442105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=COMDT – Centre Occitan des Musiques et Danses Traditionnelles 5 rue du Pont de Tounis Toulouse 31000 France;X-APPLE-RADIUS=500;X-TITLE=5 rue du Pont de Tounis:geo:1.442105,43.597815
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
+DTSTAMP:20261201T164122Z
+CREATED:20261201T114127Z
+LAST-MODIFIED:20261201T164122Z
+UID:10000273-1799452800-1799625599@www.comdt.org
+SUMMARY:Polyphonies pyrénéennes
+DESCRIPTION:Répertoire complexe et geste vocal \navec Mathilde Lalle Briand \nLe but de ce stage est de permettre aux participant.es d’apprendre un répertoire polyphonique complexe (et magnifique !) tout en s’initiant à une technique vocale spécifique basée sur la voix naturelle et la recherche d’harmoniques communes. \nAu programme : \n\nmise en voix\, prise de conscience du geste vocal : la respiration spécifique au chant\, échauffement vocal\, exercices pour le soutien\, exercices pour résonner\, exercices pour équilibrer les graves et les aiguës\, exercices concernant les harmoniques\, le timbre.\napprentissage de chants polyphoniques : transmission orale de chants voix par voix (sans partition)\, tous.tes les stagiaires apprennent toutes les voix (pas de pupitres)\, 2 ou 3 chants polyphoniques complexes en occitan (gascon) seront abordés.\nchant d’ensemble en petit et grand groupe : pratique des chants transmis en grand groupe et si possible en plus petits groupes. Travail sur le geste vocal et l’interprétation. \n\nCompétences requises : savoir reproduire une mélodie à l’oreille et tenir seul·e sa voix\nHoraires : samedi 14h – 18h30 / dimanche 9h30 – 15h \nLa nouvelle directrice du COMDT\, Mathilde Lalle Briand\, est une chanteuse professionnelle spécialiste des chants traditionnels de l’aire culturelle occitane (PLATANE\, Autan\, Mar Nòstra). Fondatrice du Choeur d’Uèi\, de la Compagnie Uèi et de l’Orchestre Populaire des Pradettes\, elle enseigne le chant occitan lors de stages ou d’ateliers tous niveaux ou confirmés depuis 2020. \n 
+URL:https://www.comdt.org/evenement/polyphonies-pyreneennes/
+LOCATION:COMDT – Centre Occitan des Musiques et Danses Traditionnelles\, 5 rue du Pont de Tounis\, Toulouse\, 31000\, France
+CATEGORIES:Stages,Stages de musique
+ATTACH;FMTTYPE=image/png:https://www.comdt.org/wp-content/uploads/2026/11/EVENT-SITE.png
+ORGANIZER;CN="COMDT":MAILTO:contact@comdt.org
+GEO:43.597815;1.442105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=COMDT – Centre Occitan des Musiques et Danses Traditionnelles 5 rue du Pont de Tounis Toulouse 31000 France;X-APPLE-RADIUS=500;X-TITLE=5 rue du Pont de Tounis:geo:1.442105,43.597815
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Paris:20270115T200000
+DTEND;TZID=Europe/Paris:20270115T200000
+DTSTAMP:20261201T134000Z
+CREATED:20261201T113909Z
+LAST-MODIFIED:20261201T134000Z
+UID:10000275-1800043200-1800043200@www.comdt.org
+SUMMARY:Duo Vidal
+DESCRIPTION:Aval sus aquel ròc \navec Xavier Vidal chant\, violon ; Mickaël Vidal chant\, clarinette\, accordéon \nMickaël et Xavier Vidal puisent des répertoires dans les fonds collectés dans le Quercy depuis les années 80. Ces collectes\, conservées par l’association la Granja à Soulomès (Lot)\, ont été menées par Xavier Vidal\, dans le département du Lot\, depuis les années 80. Cette matière musicale ne demande qu’à revivre ! Une partie importante de ce répertoire a d’ores et déjà été utilisée et revivifiée au travers de nombreux projets musicaux\, avec des musiciens lotois ou des musiciens extérieurs au Quercy. \nAu travers du chant\, Mickaël et Xavier Vidal travaillent la langue quercynoise. Ils ont également étudiés les styles propres aux instruments\, comme la clarinette\, le violon ou l’accordéon\, avec l’accent mis sur l’ornementation et la variation. Autour d’une pratique complice et ancienne\, ils développent des jeux musicaux en dialogue et en complémentarité. \n \nXavier Vidal propose un stage de violon les 16 & 17 janvier au COMDT + d’infos \nMickaël Vidal propose un stage d’accordéon diatonique les 16 & 17 janvier au COMDT + d’infos
+URL:https://www.comdt.org/evenement/duo-vidal/
+LOCATION:COMDT – Centre Occitan des Musiques et Danses Traditionnelles\, 5 rue du Pont de Tounis\, Toulouse\, 31000\, France
+CATEGORIES:Saison du COMDT
+ATTACH;FMTTYPE=image/png:https://www.comdt.org/wp-content/uploads/2026/11/EVENT-SITE-3.png
+ORGANIZER;CN="COMDT":MAILTO:contact@comdt.org
+GEO:43.597815;1.442105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=COMDT – Centre Occitan des Musiques et Danses Traditionnelles 5 rue du Pont de Tounis Toulouse 31000 France;X-APPLE-RADIUS=500;X-TITLE=5 rue du Pont de Tounis:geo:1.442105,43.597815
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+DTSTAMP:20261201T164253Z
+CREATED:20261201T113847Z
+LAST-MODIFIED:20261201T164253Z
+UID:10000276-1800057600-1800230399@www.comdt.org
+SUMMARY:Accordéon diatonique
+DESCRIPTION:Musiques du Quercy \navec Mickaël Vidal \nCe stage d’accordéon diatonique met l’accent sur les musiques traditionnelles à danser du Quercy et de ses alentours. Vous y découvrirez les bourrées et les rondes emblématiques de ce territoire\, en travaillant particulièrement sur la cadence et le phrasé qui font la singularité de ces airs d’Occitanie. \nDans une dynamique de transmission orale et collective\, le stage abordera les éléments stylistiques propres à l’instrument\, tels que le jeu en tiré-poussé et l’ornementation. Ce stage est ouvert à toutes et tous\, dès lors que vous avez déjà une première pratique de votre instrument. \nNiveau : 2 ans de pratique requis\nHoraires : samedi 14h – 18h30 / dimanche 9h30 – 15h \nOriginaire du Lot\, Mickaël Vidal débute par le saxophone avant de se consacrer pleinement aux musiques traditionnelles\, notamment au contact de Guilhem Boucher et Xavier Vidal. Formé en langue occitane à l’Université Toulouse 2 Jean Jaurès et au CRR de Toulouse\, il obtient son DEM de musiques traditionnelles en 2015 puis son DE d’enseignant en 2018. \nPédagogue reconnu dans la région toulousaine\, il enseigne au sein de diverses structures associatives (Salamandre\, Arpalhands)\, au Collège Calandreta del Pais Tolzan (2016-2021) ainsi qu’au CRR de Toulouse (2019-2025) comme professeur d’accordéon diatonique. Sur scène\, il multiplie les projets de bal et de concert (duo Abela-Vidal avec le CAMOM\, Mosaïca\, Carcín\, Dirty Caps’\, Pradel…) et publie en 2021 La Pausa\, un album solo entouré de nombreux invités. \nMickaël Vidal sera en concert avec le Duo Vidal le vendredi 15 janvier à 20h au COMDT + d’infos
+URL:https://www.comdt.org/evenement/accordeon-diatonique-2/
+LOCATION:COMDT – Centre Occitan des Musiques et Danses Traditionnelles\, 5 rue du Pont de Tounis\, Toulouse\, 31000\, France
+CATEGORIES:Stages,Stages de musique
+ATTACH;FMTTYPE=image/png:https://www.comdt.org/wp-content/uploads/2026/11/EVENT-SITE-STAGE-MICKAEL.png
+ORGANIZER;CN="COMDT":MAILTO:contact@comdt.org
+GEO:43.597815;1.442105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=COMDT – Centre Occitan des Musiques et Danses Traditionnelles 5 rue du Pont de Tounis Toulouse 31000 France;X-APPLE-RADIUS=500;X-TITLE=5 rue du Pont de Tounis:geo:1.442105,43.597815
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+DTSTAMP:20261201T164240Z
+CREATED:20261201T113858Z
+LAST-MODIFIED:20261201T164240Z
+UID:10000277-1800057600-1800230399@www.comdt.org
+SUMMARY:Violon
+DESCRIPTION:Musiques du Quercy à danser \navec Xavier Vidal \nCe stage mettra l’accent sur les musiques à danser collectées dans le Quercy (bourrées\, bourrées planières\, rondes\, calvinhadas\, mech torns\, sautièras\, figuradas\, danses en couple). Il a pour objectifs de développer le jeu individuel de chacun.ne et de développer des techniques de jeu propres à l’instrument (techniques d’archet\, doigté\, posture\, etc.) \nNiveau : 2 ans de pratique requis\nHoraires : samedi 14h – 18h30 / dimanche 9h30 – 15h \nFormé aux musiques populaires dès l’enfance\, Xavier Vidal passe par le jazz-rock avant de découvrir les musiques traditionnelles occitanes au sein des Ballets Occitans (1974) puis du Conservatoire Occitan de Toulouse (1977). Ethnomusicologue diplômé de l’EHESS\, il mène d’importants travaux de collectage et de recherche (Lauragais\, traditions campanaires\, siffleurs de danses) et fonde en 1983 l’Association pour les Musiques de Traditions Populaires en Quercy\, puis l’association La Granja dans le Lot (2005) dédiée à la diffusion et à la mémoire orale. \nTitulaire du Certificat d’Aptitude d’enseignant de musique traditionnelle (1987)\, il impulse la création de plusieurs départements pédagogiques dans le Tarn\, l’Aveyron et le Lot\, avant de coordonner celui du CRR de Toulouse depuis 2011 et d’intervenir à l’ISDAT. Toujours attaché à relier tradition et création contemporaine\, il cofonde également la formation professionnelle aux musiques modales « Caminaires » en Occitanie. \nXavier Vidal sera en concert avec le Duo Vidal le vendredi 15 janvier à 20h au COMDT + d’infos
+URL:https://www.comdt.org/evenement/violon/
+LOCATION:COMDT – Centre Occitan des Musiques et Danses Traditionnelles\, 5 rue du Pont de Tounis\, Toulouse\, 31000\, France
+CATEGORIES:Stages,Stages de musique
+ATTACH;FMTTYPE=image/png:https://www.comdt.org/wp-content/uploads/2026/11/EVENT-SITE-XAVIER.png
+ORGANIZER;CN="COMDT":MAILTO:contact@comdt.org
+GEO:43.597815;1.442105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=COMDT – Centre Occitan des Musiques et Danses Traditionnelles 5 rue du Pont de Tounis Toulouse 31000 France;X-APPLE-RADIUS=500;X-TITLE=5 rue du Pont de Tounis:geo:1.442105,43.597815
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Paris:20270122T183000
+DTEND;TZID=Europe/Paris:20270122T223000
+DTSTAMP:20261201T142103Z
+CREATED:20261201T113830Z
+LAST-MODIFIED:20261201T142103Z
+UID:10000278-1800642600-1800657000@www.comdt.org
+SUMMARY:CANTADA
+DESCRIPTION:CANTADA [cantado] : Chantez en occitan autour d’un verre !  \nLes cantades sont des soirées pour partager et découvrir des chansons traditionnelles occitanes. \nChantez en occitan autour d’un verre ! La cantada\, littéralement « le moment où l’on chante »\, est l’écho toulousain des cantèras pyrénéennes : un même geste de convivialité\, où le chant naît spontanément. Personne n’y reste spectateur·ice bien longtemps : les voix s’unissent\, se répondent\, se transmettent\, et l’occitan s’y fait langue vivante et festive.  \nChaque mois\, un répertoire est mis à l’honneur en partenariat avec l’application Ethos. Les cantadas sont animées en alternance par Anne Enjalbert\, professeure de chant du COMDT\, Mathilde Lalle Briand\, notre directrice\, Pascal Caumont et les étudiant·es du département de Musiques Traditionnelles CRR/COMDT. \n> Entrée libre\, le 3ème vendredi du mois | de 18h30 à 22h  \n—– \nSur place\, retrouvez notre bar associatif * – Nourriture froide acceptée (nous ne fournissons pas les couverts) \n*Pour consommer\, il faut être adhérent·e : au bar (2€) ou au COMDT (15€)
+URL:https://www.comdt.org/evenement/cantada/
+LOCATION:COMDT – Centre Occitan des Musiques et Danses Traditionnelles\, 5 rue du Pont de Tounis\, Toulouse\, 31000\, France
+CATEGORIES:Saison du COMDT
+ATTACH;FMTTYPE=image/png:https://www.comdt.org/wp-content/uploads/2026/11/EVENT-CANTADA-27.png
+ORGANIZER;CN="COMDT":MAILTO:contact@comdt.org
+GEO:43.597815;1.442105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=COMDT – Centre Occitan des Musiques et Danses Traditionnelles 5 rue du Pont de Tounis Toulouse 31000 France;X-APPLE-RADIUS=500;X-TITLE=5 rue du Pont de Tounis:geo:1.442105,43.597815
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Paris:20270128T203000
+DTEND;TZID=Europe/Paris:20270128T233000
+DTSTAMP:20261201T144211Z
+CREATED:20261201T113821Z
+LAST-MODIFIED:20261201T144211Z
+UID:10000279-1801168200-1801179000@www.comdt.org
+SUMMARY:Serada musicaire·as dançaire·as / Rencontre musicien·nes danseur·ses
+DESCRIPTION:SERADA [sérado] : venez jouer et danser ! \nQuelle plus belle pratique que le bal pour vivre les musiques et danses traditionnelles occitanes ? La soirée commence par une initiation à une danse par Françoise Farenc\, puis des professeur·es et des élèves du COMDT prennent la scène pour faire danser le public. \nÀ partir de 22h\, place aux musicien·nes et aux groupes extérieurs\, avec inscription sur place\, pour le soir même ou une autre date de la saison\, avant un bœuf final où tout le monde est bienvenue. Débutant·es ou habitué·es des parquets\, tout le monde a sa place dans le bal. \n> Entrée libre\, le 4ème jeudi du mois | de 20h30 à 23h30 \n—– \nSur place\, retrouvez notre bar associatif * – Nourriture froide acceptée (nous ne fournissons pas les couverts) \n*Pour consommer\, il faut être adhérent·e : au bar (2€) ou au COMDT (15€) \n 
+URL:https://www.comdt.org/evenement/serada-musicaire%c2%b7as-dancaire%c2%b7as-rencontres-musicien%c2%b7nes-danseur%c2%b7ses/
+LOCATION:COMDT – Centre Occitan des Musiques et Danses Traditionnelles\, 5 rue du Pont de Tounis\, Toulouse\, 31000\, France
+CATEGORIES:Saison du COMDT
+ATTACH;FMTTYPE=image/png:https://www.comdt.org/wp-content/uploads/2026/11/EVENT-SERADA-27.png
+ORGANIZER;CN="COMDT":MAILTO:contact@comdt.org
+GEO:43.597815;1.442105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=COMDT – Centre Occitan des Musiques et Danses Traditionnelles 5 rue du Pont de Tounis Toulouse 31000 France;X-APPLE-RADIUS=500;X-TITLE=5 rue du Pont de Tounis:geo:1.442105,43.597815
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+DTSTAMP:20261201T164758Z
+CREATED:20261201T113804Z
+LAST-MODIFIED:20261201T164758Z
+UID:10000280-1801267200-1801439999@www.comdt.org
+SUMMARY:Bourrées du nord du Massif Central
+DESCRIPTION:Avec Gilles Lauprêtre & Rachel Averly  \n\n\nBerry\, Bourbonnais\, Nivernais et Morvan forment la partie nord des terroirs de bourrées. Ces danses ont en commun un accent particulier : un appui caractéristique sur le temps fort des mesures paires. \nCe stage vous propose de comparer les techniques de pas et d’appuis\, l’engagement physique et les postures propres à chacun de ces terroirs. L’accent sera également mis sur l’écoute et l’échange entre danseurs\, la relation entre musique et danse\, ainsi que sur les possibilités d’interprétation qu’offrent ces répertoires aujourd’hui. \nNous interrogerons enfin les différents regards portés sur ces pratiques — par les collecteurs\, les acteurs du mouvement revival ou les groupes folkloriques — et leurs incidences sur l’évolution des répertoires. Une présentation de documents vidéo viendra compléter cette approche. \n\n\nNiveau : être avancé dans le pas de bourrée \nHoraires : samedi 14h – 18h30 /  dimanche 9h30 – 15h \nGilles Lauprêtre est un danseur passionné par les répertoires de bourrées qu’il partage lors de nombreux stages et ateliers. A la fois formateur\, collecteur\, il est aussi musicien spécialisé dans les danses des terroirs de bourrées et l’histoire de la danse de bal. Il sera accompagné de Rachel Averly\, flûtiste et danseuse\, spécialiste de ces répertoires.
+URL:https://www.comdt.org/evenement/bourrees-du-nord-du-massif-central/
+LOCATION:COMDT – Centre Occitan des Musiques et Danses Traditionnelles\, 5 rue du Pont de Tounis\, Toulouse\, 31000\, France
+CATEGORIES:Stages,Stages de danse
+ATTACH;FMTTYPE=image/png:https://www.comdt.org/wp-content/uploads/2026/11/EVENT-SITE-4.png
+ORGANIZER;CN="COMDT":MAILTO:contact@comdt.org
+GEO:43.597815;1.442105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=COMDT – Centre Occitan des Musiques et Danses Traditionnelles 5 rue du Pont de Tounis Toulouse 31000 France;X-APPLE-RADIUS=500;X-TITLE=5 rue du Pont de Tounis:geo:1.442105,43.597815
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Paris:20270205T183000
+DTEND;TZID=Europe/Paris:20270205T223000
+DTSTAMP:20261201T142041Z
+CREATED:20261201T135528Z
+LAST-MODIFIED:20261201T142041Z
+UID:10000281-1801852200-1801866600@www.comdt.org
+SUMMARY:SESILHA
+DESCRIPTION:SESILHA [sésilio] : Prenez vos instruments\, quels qu’ils soient !  \nLes sessions trad occitanes sont des rencontres conviviales où l’on apprend à l’oreille et où l’on improvise sur du répertoire occitan. Chacun·e peut lancer un air ; les autres le suivent ou l’apprennent sur le vif\, quel que soit leur niveau.  \nLes sesilhas sont animées par Éline Rivière\, notre documentaliste\, et en alternance par les professeur·es du COMDT.  \n> Entrée libre\, le 1er vendredi du mois | de 18h30 à 22h  \n—– \nSur place\, retrouvez notre bar associatif * – Nourriture froide acceptée (nous ne fournissons pas les couverts) \n*Pour consommer\, il faut être adhérent·e : au bar (2€) ou au COMDT (15€)
+URL:https://www.comdt.org/evenement/sesilha-2/
+LOCATION:COMDT – Centre Occitan des Musiques et Danses Traditionnelles\, 5 rue du Pont de Tounis\, Toulouse\, 31000\, France
+CATEGORIES:Saison du COMDT
+ATTACH;FMTTYPE=image/png:https://www.comdt.org/wp-content/uploads/2026/11/EVENT-SITE-1.png
+ORGANIZER;CN="COMDT":MAILTO:contact@comdt.org
+GEO:43.597815;1.442105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=COMDT – Centre Occitan des Musiques et Danses Traditionnelles 5 rue du Pont de Tounis Toulouse 31000 France;X-APPLE-RADIUS=500;X-TITLE=5 rue du Pont de Tounis:geo:1.442105,43.597815
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Paris:20270206T170000
+DTEND;TZID=Europe/Paris:20270206T170000
+DTSTAMP:20261201T142033Z
+CREATED:20261201T140045Z
+LAST-MODIFIED:20261201T142033Z
+UID:10000282-1801933200-1801933200@www.comdt.org
+SUMMARY:Lurodei / Festival Détours de chant
+DESCRIPTION:Ce concert s’inscrit dans le cadre du festival Détours de chant. \navec Maylis Raynal ; Manon Irigoyen chant \nChants traditionnels et polyphoniques \nMaylis Raynal et Manon Irigoyen créent un duo mêlant chant traditionnel basque et composition originale. Leurs instruments sont principalement leurs voix\, mais aussi un violoncelle transformé parfois en ttun ttun et un synthétiseur un peu particulier… Elles parlent d’amour\, de liberté\, de nature\, avec des instrumentations et des chants à la fois terriens et mouvants\, à l’image du territoire où elles ont grandi. Un vaste pays peuplé d’oiseaux\, entre océan et montagne. Elles veulent lui rendre hommage à leur façon\, avec des arrangements musicaux inspirés à la fois du présent et du chemin commun déjà parcouru\, empreint de ce patrimoine immatériel qu’est le chant traditionnel et polyphonique. \nTarif : de 10 € à 15 € \nPlus d’infos et billetterie sur le site de Détours de chant \nMaylis Raynal propose un stage de polyphonies basques le dimanche 7 janvier au COMDT + d’infos
+URL:https://www.comdt.org/evenement/lurodei-festival-detours-de-chant/
+LOCATION:COMDT – Centre Occitan des Musiques et Danses Traditionnelles\, 5 rue du Pont de Tounis\, Toulouse\, 31000\, France
+CATEGORIES:Evénements partenaires,Partenariats,Saison du COMDT
+ATTACH;FMTTYPE=image/jpeg:https://www.comdt.org/wp-content/uploads/2025/12/EVENT-SITE.jpg
+ORGANIZER;CN="COMDT":MAILTO:contact@comdt.org
+GEO:43.597815;1.442105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=COMDT – Centre Occitan des Musiques et Danses Traditionnelles 5 rue du Pont de Tounis Toulouse 31000 France;X-APPLE-RADIUS=500;X-TITLE=5 rue du Pont de Tounis:geo:1.442105,43.597815
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Paris:20270207T093000
+DTEND;TZID=Europe/Paris:20270207T150000
+DTSTAMP:20261201T143726Z
+CREATED:20261201T141115Z
+LAST-MODIFIED:20261201T143726Z
+UID:10000283-1801992600-1802012400@www.comdt.org
+SUMMARY:Popyphonies basques
+DESCRIPTION:avec Maylis Raynal \nAu cours de ce stage d’une journée\, vous explorerez deux à trois chants basques à trois voix via la transmission orale : écoutez\, imitez\, répétez\, imprégnez-vous peu à peu des mélodies et trouvez votre place dans le tissage des voix. \nAu programme : temps d’échauffement corps et voix\, travail vocal et d’oreille via différents exercices sous forme de jeux vocaux\, transmission des chants\, point sur la prononciation de l’euskara\, traduction des chants. \nNiveau : tous niveaux\nHoraires : 9h30 – 15h \nMaylis Raynal est née à Saint-Palais\, au pays basque\, où elle découvre la musique dès l’âge de six ans à travers l’apprentissage du piano. Baignée dès son enfance par la richesse des répertoires classiques et traditionnels\, elle développe un parcours musical ancré à la fois dans l’écrit et l’oralité.\nTrès tôt animée par l’envie de transmettre\, elle se forme au Conservatoire de Bayonne puis de Toulouse\, étudie l’électroacoustique et l’instrument vocal. Elle imagine le chant et poursuit sa formation à Paris au Pôle Supérieur\, où elle obtient en 2018 un master en métiers du son\, de la voix et des arts sonores (en partenariat avec le GRM – Groupe de Recherches Musicales). Active artistiquement\, elle a croisé de nombreux projets variés (enregistrements\, spectacles\, création de ballets\, accorde une grande importance à la transmission de la culture basque) et est membre de plusieurs groupes (Alcéime\, Les Cop(i)n·es). Elle est également intervenante associée au Conservatoire de Bordeaux (CRR).\n \nMaylis Raynal sera en concert avec le Lurodei le samedi 7 février à 17h au COMDT + d’infos
+URL:https://www.comdt.org/evenement/popyphonies-basques/
+LOCATION:COMDT – Centre Occitan des Musiques et Danses Traditionnelles\, 5 rue du Pont de Tounis\, Toulouse\, 31000\, France
+CATEGORIES:Stages,Stages de musique
+ATTACH;FMTTYPE=image/png:https://www.comdt.org/wp-content/uploads/2026/12/EVENT-SITE.png
+ORGANIZER;CN="COMDT":MAILTO:contact@comdt.org
+GEO:43.597815;1.442105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=COMDT – Centre Occitan des Musiques et Danses Traditionnelles 5 rue du Pont de Tounis Toulouse 31000 France;X-APPLE-RADIUS=500;X-TITLE=5 rue du Pont de Tounis:geo:1.442105,43.597815
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Paris:20270210T200000
+DTEND;TZID=Europe/Paris:20270210T200000
+DTSTAMP:20261201T141955Z
+CREATED:20261201T141955Z
+LAST-MODIFIED:20261201T141955Z
+UID:10000284-1802289600-1802289600@www.comdt.org
+SUMMARY:Veillée avec Caminaires
+DESCRIPTION:Veillée avec les stagiaires de la formation Caminaires\, dirigée par Laurent Cavalié \nVenez à la rencontre des douze musiciens·nes professionnel·les qui se forment aux musiques populaires occitanes pour une veillée de musique\, de chants et de paroles. Il n’est pas impossible que la soirée se termine par un bal improvisé ou un concert intimiste… \nCaminaires est une formation professionnelle de dix mois (septembre à juin)\, consacrée à l’interprétation des musiques modales occitanes — échelles\, rythmes et variations — étudiées en écho aux traditions savantes du maqâm et aux musiques méditerranéennes\, et transmises par l’oralité comme le veut le répertoire populaire. Elle s’appuie sur les fonds d’archives régionaux (CORDAE\, COMDT…) et s’adresse à des musicien·nes professionnel·les confirmé·es\, sans condition de diplôme. Cette soirée restitue sous forme de veillée\, le projet collectif de la promotion accueillie au COMDT du 8 au 12 février. \nLa formation Caminaires est portée par Sirventés\, en partenariat avec la DROM\, avec le soutien de la Région Occitanie et l’AFDAS\, réalisé avec le soutien du Théâtre + Cinéma Scène Nationale Grand Narbonne\, COMDT\, Les Docks et La Soulane. \n> Entrée libre
+URL:https://www.comdt.org/evenement/veillee-avec-caminaires/
+LOCATION:COMDT – Centre Occitan des Musiques et Danses Traditionnelles\, 5 rue du Pont de Tounis\, Toulouse\, 31000\, France
+CATEGORIES:Saison du COMDT
+ATTACH;FMTTYPE=image/png:https://www.comdt.org/wp-content/uploads/2026/12/EVENT-SITE-1.png
+ORGANIZER;CN="COMDT":MAILTO:contact@comdt.org
+GEO:43.597815;1.442105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=COMDT – Centre Occitan des Musiques et Danses Traditionnelles 5 rue du Pont de Tounis Toulouse 31000 France;X-APPLE-RADIUS=500;X-TITLE=5 rue du Pont de Tounis:geo:1.442105,43.597815
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270222
+DTSTAMP:20261201T142848Z
+CREATED:20261201T142848Z
+LAST-MODIFIED:20261201T142848Z
+UID:10000285-1803081600-1803254399@www.comdt.org
+SUMMARY:Polyphonies géorgiennes
+DESCRIPTION:avec Zoé Perret \nComment « sonner géorgien » ? La richesse des chants polyphoniques géorgiens réside autant dans la beauté de leurs harmonies ancestrales que dans l’attention portée au son du groupe et à la grande diversité des styles : son fluide en Samegrelo\, plus direct en Gourie\, mélismes caractéristiques en Tusheti ou en Kakheti\, ou encore harmonie « rugueuse » en Svaneti. \nEnsemble\, nous découvrirons ces styles et explorerons les chemins pour nous les approprier\, tout en laissant s’exprimer notre voix unique. Une place importante sera réservée à l’échauffement corporel\, vocal et dans l’espace\, aux explorations improvisées\, ainsi qu’au travail sur le timbre\, les harmoniques\, l’écoute et la cohésion de groupe. \nNiveau : savoir reproduire une mélodie à l’oreille et chanter en polyphonie\nHoraires : samedi 14h – 18h30 / dimanche 9h30 – 15h \nVioloniste et chanteuse\, Zoé Perret s’est formée aux conservatoires de Montpellier et Paris (master en ethnomusicologie\, direction de chœur). Elle a vécu 16 ans en Géorgie\, s’imprégnant des traditions vocales locales auprès de maîtres et se produisant avec des ensembles reconnus (Ialoni\, Kimilia). Pédagogue passionnée\, formée à la méthode Chant Voix et Corps\, elle transmet les polyphonies et l’improvisation à travers des ateliers et des stages (Errobiko Festivala\, Roy Hart). De retour en France\, elle collabore à Toulouse avec la compagnie Uèi\, le collectif Platane et divers projets de création mêlant musiques traditionnelles\, violon et expérimentation vocale. \n 
+URL:https://www.comdt.org/evenement/polyphonies-georgiennes/
+LOCATION:COMDT – Centre Occitan des Musiques et Danses Traditionnelles\, 5 rue du Pont de Tounis\, Toulouse\, 31000\, France
+CATEGORIES:Stages,Stages de musique
+ATTACH;FMTTYPE=image/png:https://www.comdt.org/wp-content/uploads/2026/12/EVENT-SITE-2.png
+ORGANIZER;CN="COMDT":MAILTO:contact@comdt.org
+GEO:43.597815;1.442105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=COMDT – Centre Occitan des Musiques et Danses Traditionnelles 5 rue du Pont de Tounis Toulouse 31000 France;X-APPLE-RADIUS=500;X-TITLE=5 rue du Pont de Tounis:geo:1.442105,43.597815
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Paris:20270225T203000
+DTEND;TZID=Europe/Paris:20270225T233000
+DTSTAMP:20261201T144205Z
+CREATED:20261201T143230Z
+LAST-MODIFIED:20261201T144205Z
+UID:10000287-1803587400-1803598200@www.comdt.org
+SUMMARY:Serada musicaire·as dançaire·as / Rencontre musicien·nes danseur·ses
+DESCRIPTION:SERADA [sérado] : venez jouer et danser ! \nEn présence du groupe Bèc (Estelle Andrieu accordéon\, voix ; Camille Idrac voix ; Laurie Marchand voix) \nQuelle plus belle pratique que le bal pour vivre les musiques et danses traditionnelles occitanes ? La soirée commence par une initiation à une danse par Françoise Farenc\, puis des professeur·es et des élèves du COMDT prennent la scène pour faire danser le public. \nÀ partir de 22h\, place aux musicien·nes et aux groupes extérieurs\, avec inscription sur place\, pour le soir même ou une autre date de la saison\, avant un bœuf final où tout le monde est bienvenue. Débutant·es ou habitué·es des parquets\, tout le monde a sa place dans le bal. \n> Entrée libre\, le 4ème jeudi du mois | de 20h30 à 23h30 \n—– \nSur place\, retrouvez notre bar associatif * – Nourriture froide acceptée (nous ne fournissons pas les couverts) \n*Pour consommer\, il faut être adhérent·e : au bar (2€) ou au COMDT (15€) \n 
+URL:https://www.comdt.org/evenement/serada-musicaire%c2%b7as-dancaire%c2%b7as-rencontres-musicien%c2%b7nes-danseur%c2%b7ses-2/
+LOCATION:COMDT – Centre Occitan des Musiques et Danses Traditionnelles\, 5 rue du Pont de Tounis\, Toulouse\, 31000\, France
+CATEGORIES:Saison du COMDT
+ATTACH;FMTTYPE=image/png:https://www.comdt.org/wp-content/uploads/2026/11/EVENT-SERADA-27.png
+ORGANIZER;CN="COMDT":MAILTO:contact@comdt.org
+GEO:43.597815;1.442105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=COMDT – Centre Occitan des Musiques et Danses Traditionnelles 5 rue du Pont de Tounis Toulouse 31000 France;X-APPLE-RADIUS=500;X-TITLE=5 rue du Pont de Tounis:geo:1.442105,43.597815
+END:VEVENT
+END:VCALENDAR

@@ -96,6 +96,39 @@
   "confirme": true
  },
  {
+  "id": "1de0dc738c2798ff969d56b32bc110beae23a539",
+  "titre": "Jam bluegrass (Bluegrassoulet)",
+  "debut": "2026-12-10T19:30:00+01:00",
+  "fin": null,
+  "lieu": "Kalimera",
+  "adresse": "15 rue de Toul, 31000 Toulouse",
+  "styles": [
+   "bluegrass"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": "https://france-bluegrass.fr/france-bluegrass-jams.php?bluegrass-jam=134",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "ac144f810eaf56e0804008f5b20ecbad6dcb52c9",
+  "titre": "La Jam de Betty Pop's, scène ouverte",
+  "debut": "2026-12-10T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Betty Pop's",
+  "adresse": "2 place du Ravelin, 31300 Toulouse",
+  "styles": [
+   "funk",
+   "tous"
+  ],
+  "type": "jam",
+  "prix": "gratuit",
+  "url": "https://bettypops.fr/",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
   "id": "c07cd35ecc2cf7d205e058f2f09790b8e54348a4",
   "titre": "Jazz session et scène ouverte",
   "debut": "2026-12-10T21:00:00+01:00",
@@ -192,6 +225,40 @@
   "confirme": true
  },
  {
+  "id": "bb19a77156cad18d63355e965646f2cb0c1fdf58",
+  "titre": "CANTADA",
+  "debut": "2026-12-17T20:30:00+01:00",
+  "fin": "2026-12-17T20:30:00+01:00",
+  "lieu": "COMDT",
+  "adresse": "5 rue du Pont de Tounis, 31000 Toulouse",
+  "styles": [
+   "trad",
+   "occitan"
+  ],
+  "type": "session_trad",
+  "prix": null,
+  "url": "https://www.comdt.org/evenement/cantade-3/",
+  "source": "comdt",
+  "confirme": true
+ },
+ {
+  "id": "d6de91f41a393b55c3e4a1aa4d716b78ab4b8465",
+  "titre": "La Jam de Betty Pop's, scène ouverte",
+  "debut": "2026-12-17T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Betty Pop's",
+  "adresse": "2 place du Ravelin, 31300 Toulouse",
+  "styles": [
+   "funk",
+   "tous"
+  ],
+  "type": "jam",
+  "prix": "gratuit",
+  "url": "https://bettypops.fr/",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
   "id": "bf755232721c6e16c5e31536621b4a1ce4d0152f",
   "titre": "Jazz session et scène ouverte",
   "debut": "2026-12-17T21:00:00+01:00",
@@ -268,6 +335,23 @@
   "type": "jam",
   "prix": null,
   "url": "https://allevents.in/toulouse/jam-sc%C3%A8ne-ouverte/200030830083532",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "75b15dae7470530949f1ee92e9f3afe51d38aa10",
+  "titre": "La Jam de Betty Pop's, scène ouverte",
+  "debut": "2026-12-24T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Betty Pop's",
+  "adresse": "2 place du Ravelin, 31300 Toulouse",
+  "styles": [
+   "funk",
+   "tous"
+  ],
+  "type": "jam",
+  "prix": "gratuit",
+  "url": "https://bettypops.fr/",
   "source": "recurrence",
   "confirme": false
  },
@@ -352,6 +436,23 @@
   "confirme": false
  },
  {
+  "id": "5bc7d5572422fb9c783784f194e41456459c2e37",
+  "titre": "La Jam de Betty Pop's, scène ouverte",
+  "debut": "2026-12-31T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Betty Pop's",
+  "adresse": "2 place du Ravelin, 31300 Toulouse",
+  "styles": [
+   "funk",
+   "tous"
+  ],
+  "type": "jam",
+  "prix": "gratuit",
+  "url": "https://bettypops.fr/",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
   "id": "edde174f8f45427e21d3c0b486bf4e7cc03a555e",
   "titre": "Jazz session et scène ouverte",
   "debut": "2026-12-31T21:00:00+01:00",
@@ -364,23 +465,6 @@
   "type": "jam",
   "prix": null,
   "url": null,
-  "source": "recurrence",
-  "confirme": false
- },
- {
-  "id": "745b378cb1a351f57022754529dae330d11c623f",
-  "titre": "Sesilha, session occitane acoustique",
-  "debut": "2027-01-01T18:30:00+01:00",
-  "fin": null,
-  "lieu": "COMDT",
-  "adresse": "5 rue du Pont de Tounis, 31000 Toulouse",
-  "styles": [
-   "trad",
-   "occitan"
-  ],
-  "type": "session_trad",
-  "prix": "gratuit",
-  "url": "https://www.comdt.org/evenement/sesilha/",
   "source": "recurrence",
   "confirme": false
  },
@@ -450,6 +534,23 @@
   "confirme": false
  },
  {
+  "id": "c602ddf72c5a282660a19a09fc347fd5d91954f2",
+  "titre": "La Jam de Betty Pop's, scène ouverte",
+  "debut": "2027-01-07T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Betty Pop's",
+  "adresse": "2 place du Ravelin, 31300 Toulouse",
+  "styles": [
+   "funk",
+   "tous"
+  ],
+  "type": "jam",
+  "prix": "gratuit",
+  "url": "https://bettypops.fr/",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
   "id": "b8477ad6bfd9c957648ec88cd2fd83a2bcf2fe09",
   "titre": "Music'Halle, jam session jazz",
   "debut": "2027-01-07T21:00:00+01:00",
@@ -480,6 +581,23 @@
   "url": null,
   "source": "recurrence",
   "confirme": false
+ },
+ {
+  "id": "6cc3b08282aa44cd6d84af1554fbf744d428cf1c",
+  "titre": "SESILHA",
+  "debut": "2027-01-08T18:30:00+01:00",
+  "fin": "2027-01-08T22:30:00+01:00",
+  "lieu": "COMDT",
+  "adresse": "5 rue du Pont de Tounis, 31000 Toulouse",
+  "styles": [
+   "trad",
+   "occitan"
+  ],
+  "type": "session_trad",
+  "prix": null,
+  "url": "https://www.comdt.org/evenement/sesilha/",
+  "source": "comdt",
+  "confirme": true
  },
  {
   "id": "9e3bec216995a30e5f1dfc67cad3234b675d9503",
@@ -542,6 +660,39 @@
   "type": "jam",
   "prix": "gratuit",
   "url": "https://www.le-taquin.fr/concerts-a-venir/",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "b1cebbfab8644a01563ae83bf9fbae03a2dd248a",
+  "titre": "Jam bluegrass (Bluegrassoulet)",
+  "debut": "2027-01-14T19:30:00+01:00",
+  "fin": null,
+  "lieu": "Kalimera",
+  "adresse": "15 rue de Toul, 31000 Toulouse",
+  "styles": [
+   "bluegrass"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": "https://france-bluegrass.fr/france-bluegrass-jams.php?bluegrass-jam=134",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "159da7821e3a43eb8c02a87f037682f17d5e4806",
+  "titre": "La Jam de Betty Pop's, scène ouverte",
+  "debut": "2027-01-14T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Betty Pop's",
+  "adresse": "2 place du Ravelin, 31300 Toulouse",
+  "styles": [
+   "funk",
+   "tous"
+  ],
+  "type": "jam",
+  "prix": "gratuit",
+  "url": "https://bettypops.fr/",
   "source": "recurrence",
   "confirme": false
  },
@@ -610,6 +761,23 @@
   "confirme": false
  },
  {
+  "id": "fa476247d8a861f091bce727b41a849300c5ec9f",
+  "titre": "La Jam de Betty Pop's, scène ouverte",
+  "debut": "2027-01-21T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Betty Pop's",
+  "adresse": "2 place du Ravelin, 31300 Toulouse",
+  "styles": [
+   "funk",
+   "tous"
+  ],
+  "type": "jam",
+  "prix": "gratuit",
+  "url": "https://bettypops.fr/",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
   "id": "ce96ccf882288a291ce2e22dd0d702aab43575af",
   "titre": "Jazz session et scène ouverte",
   "debut": "2027-01-21T21:00:00+01:00",
@@ -624,6 +792,22 @@
   "url": null,
   "source": "recurrence",
   "confirme": false
+ },
+ {
+  "id": "2cc4d4a264955255937c5417ce6d1f9ddda321c5",
+  "titre": "CANTADA",
+  "debut": "2027-01-22T18:30:00+01:00",
+  "fin": "2027-01-22T22:30:00+01:00",
+  "lieu": "COMDT",
+  "adresse": "5 rue du Pont de Tounis, 31000 Toulouse",
+  "styles": [
+   "occitan"
+  ],
+  "type": "session_trad",
+  "prix": null,
+  "url": "https://www.comdt.org/evenement/cantada/",
+  "source": "comdt",
+  "confirme": true
  },
  {
   "id": "89df5933021a6bfb17b4fd384e68aa077ff69ed0",
@@ -734,6 +918,39 @@
   "type": "jam",
   "prix": null,
   "url": "https://allevents.in/toulouse/jam-sc%C3%A8ne-ouverte/200030830083532",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "03557d7ba6d1558f91c741ad64ea1c7f25c541de",
+  "titre": "Serada musicaire·as dançaire·as / Rencontre musicien·nes danseur·ses",
+  "debut": "2027-01-28T20:30:00+01:00",
+  "fin": "2027-01-28T23:30:00+01:00",
+  "lieu": "COMDT",
+  "adresse": "5 rue du Pont de Tounis, 31000 Toulouse",
+  "styles": [
+   "occitan"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": "https://www.comdt.org/evenement/serada-musicaire%c2%b7as-dancaire%c2%b7as-rencontres-musicien%c2%b7nes-danseur%c2%b7ses/",
+  "source": "comdt",
+  "confirme": true
+ },
+ {
+  "id": "6343de3c38b7923de0725ecc28f0817c0afbbb03",
+  "titre": "La Jam de Betty Pop's, scène ouverte",
+  "debut": "2027-01-28T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Betty Pop's",
+  "adresse": "2 place du Ravelin, 31300 Toulouse",
+  "styles": [
+   "funk",
+   "tous"
+  ],
+  "type": "jam",
+  "prix": "gratuit",
+  "url": "https://bettypops.fr/",
   "source": "recurrence",
   "confirme": false
  },

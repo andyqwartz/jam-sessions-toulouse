@@ -65,3 +65,19 @@ def test_canoniser_lieux():
               lieu="Centre occitan des musiques et danses traditionnelles (COMDT)", source="metropole")
     canoniser_lieux([e])
     assert e.lieu == "COMDT" and e.adresse.startswith("5 rue du Pont de Tounis")
+
+
+def test_recurrence_remplacee_quand_sa_source_a_repondu():
+    entrees = [{"lieu": "COMDT", "titre": "Sesilha", "rrule": "FREQ=MONTHLY;BYDAY=1FR", "heure": "18:30",
+                "remplacee_par": "comdt"}]
+    assert generer(date(2026, 12, 1), 60, entrees, sources_ok={"comdt"}) == []
+    assert len(generer(date(2026, 12, 1), 60, entrees, sources_ok=set())) == 2
+
+
+def test_style_bluegrass_et_nouveaux_lieux_du_jeudi():
+    assert detecter_styles("JAM BLUEGRASS au Kalimera") == ["bluegrass"]
+    jeudis = [e for e in generer(date(2026, 12, 1), 31) if e.lieu in ("Betty Pop's", "Kalimera")]
+    betty = [e.debut.isoformat() for e in jeudis if e.lieu == "Betty Pop's"]
+    kali = [e.debut.isoformat() for e in jeudis if e.lieu == "Kalimera"]
+    assert betty[:2] == ["2026-12-03T21:00:00+01:00", "2026-12-10T21:00:00+01:00"]
+    assert kali == ["2026-12-10T19:30:00+01:00"]
