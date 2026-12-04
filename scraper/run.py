@@ -21,7 +21,8 @@ sys.path.insert(0, str(RACINE))
 from icalendar import Calendar, Event as VEvent  # noqa: E402
 
 from scraper import recurring  # noqa: E402
-from scraper.filters import dedoublonner, detecter_styles, detecter_type, garder  # noqa: E402
+from scraper.filters import (dans_la_metropole, dedoublonner, detecter_styles, detecter_type,  # noqa: E402
+                             garder, nettoyer_lieu)
 from scraper.model import TZ, Event  # noqa: E402
 from scraper.sources import comdt, metropole, ods_haute_garonne, openagenda, taquin  # noqa: E402
 
@@ -92,15 +93,17 @@ def main() -> int:
             gardes = []
             for c in src.collecter(debut, fin):
                 ev = c.event
-                if not garder(ev.titre, c.description):
+                if not garder(ev.titre, c.description) or not dans_la_metropole(ev.adresse):
                     continue
+                ev.lieu = nettoyer_lieu(ev.lieu, ev.adresse)
                 ev.styles = detecter_styles(ev.titre, c.description)
                 ev.type = detecter_type(ev.titre, c.description)
                 gardes.append(ev)
             reels += gardes
             statut["sources"][src.NOM] = {"passage": passage, "nb": len(gardes), "erreur": None}
         except Exception as exc:  # une source en panne n'arrête pas le build
-            conserves = [e for e in anciens if e.source == src.NOM and e.debut.date() >= debut]
+            conserves = [e for e in anciens if e.source == src.NOM and e.debut.date() >= debut
+                         and dans_la_metropole(e.adresse)]
             reels += conserves
             statut["sources"][src.NOM] = {"passage": passage, "nb": len(conserves),
                                           "erreur": f"{type(exc).__name__}: {exc}"}

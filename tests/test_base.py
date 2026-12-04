@@ -81,3 +81,21 @@ def test_style_bluegrass_et_nouveaux_lieux_du_jeudi():
     kali = [e.debut.isoformat() for e in jeudis if e.lieu == "Kalimera"]
     assert betty[:2] == ["2026-12-03T21:00:00+01:00", "2026-12-10T21:00:00+01:00"]
     assert kali == ["2026-12-10T19:30:00+01:00"]
+
+
+def test_zone_metropole_ecarte_castanet_et_garde_saint_orens():
+    from scraper.filters import dans_la_metropole
+    assert not dans_la_metropole("16 bis avenue de Toulouse - 31320 Castanet Tolosan")
+    assert not dans_la_metropole("1 avenue de toulouse 31320 Castanet-Tolosan")
+    assert dans_la_metropole("Biergarten, 31650 Saint-Orens-de-Gameville")
+    assert dans_la_metropole("5 rue du Pont de Tounis, 31000 Toulouse")
+    assert dans_la_metropole("Allée X, 31500 Toulouse, France")
+    assert dans_la_metropole("12 rue Y, 31130 L'Union")
+    assert dans_la_metropole(None)          # adresse inconnue : on garde
+
+
+def test_nom_du_lieu_sans_son_adresse():
+    from scraper.filters import nettoyer_lieu
+    adr = "16 bis avenue de Toulouse - 31320 Castanet Tolosan"
+    assert nettoyer_lieu(f"Le Grenier, {adr}", adr) == "Le Grenier"
+    assert nettoyer_lieu("Le Taquin", "23 rue des Amidonniers, 31000 Toulouse") == "Le Taquin"

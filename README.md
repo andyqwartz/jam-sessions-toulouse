@@ -12,7 +12,7 @@ Chaque matin à 4 h 17 (UTC), GitHub Actions lance `scraper/run.py`, qui :
    - OpenAgenda (agendas Toulouse Métropole, Toulouse et Haute-Garonne) ;
    - l'agenda du Taquin ;
    - l'agenda de la Métropole ;
-2. garde les jams, bœufs, scènes ouvertes et sessions trad ;
+2. garde les jams, bœufs, scènes ouvertes et sessions trad, dans les 37 communes de Toulouse Métropole ;
 3. ajoute les rendez-vous réguliers de `data/recurring.yaml`, marqués « horaire à confirmer » ;
 4. dédoublonne, puis écrit `data/events.json`, `data/status.json` et `site/jam-sessions.ics`.
 

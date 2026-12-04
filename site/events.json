@@ -80,22 +80,6 @@
   "confirme": true
  },
  {
-  "id": "91619b9c8b5bb4f831a7d3e98bd7c6fec4ab7f1a",
-  "titre": "Scène Ouverte JAZZ",
-  "debut": "2026-12-10T19:00:00+01:00",
-  "fin": "2026-12-10T22:00:00+01:00",
-  "lieu": "Le Labo (MJC)",
-  "adresse": "20 avenue de toulouse 31320 Castanet-Tolosan",
-  "styles": [
-   "jazz"
-  ],
-  "type": "scene_ouverte",
-  "prix": "Participation libre, mais nécessaire",
-  "url": "https://openagenda.com/castanet-tolosan/events/22055158_scene-ouverte-jazz-4390674",
-  "source": "openagenda",
-  "confirme": true
- },
- {
   "id": "1de0dc738c2798ff969d56b32bc110beae23a539",
   "titre": "Jam bluegrass (Bluegrassoulet)",
   "debut": "2026-12-10T19:30:00+01:00",
@@ -209,22 +193,6 @@
   "confirme": false
  },
  {
-  "id": "0794275331b63897de1996ca7b5b3b7d3a485ee9",
-  "titre": "Jam Jazz",
-  "debut": "2026-12-17T19:00:00+01:00",
-  "fin": "2026-12-17T22:00:00+01:00",
-  "lieu": "Le Grenier, 16 bis avenue de Toulouse - 31320 Castanet Tolosan",
-  "adresse": "16 bis avenue de Toulouse - 31320 Castanet Tolosan",
-  "styles": [
-   "jazz"
-  ],
-  "type": "jam",
-  "prix": "Gratuit",
-  "url": "https://openagenda.com/castanet-tolosan/events/12922453_jam-jazz-1854920",
-  "source": "openagenda",
-  "confirme": true
- },
- {
   "id": "bb19a77156cad18d63355e965646f2cb0c1fdf58",
   "titre": "CANTADA",
   "debut": "2026-12-17T20:30:00+01:00",
@@ -273,22 +241,6 @@
   "url": null,
   "source": "recurrence",
   "confirme": false
- },
- {
-  "id": "9ccd17bc4c5585e583fe7f234fb08fc37e816de2",
-  "titre": "Jam' Irlande",
-  "debut": "2026-12-18T20:00:00+01:00",
-  "fin": "2026-12-18T23:00:00+01:00",
-  "lieu": "Le Grenier, 16 bis avenue de Toulouse - 31320 Castanet Tolosan",
-  "adresse": "16 bis avenue de Toulouse - 31320 Castanet Tolosan",
-  "styles": [
-   "irlandais"
-  ],
-  "type": "jam",
-  "prix": "Gratuit",
-  "url": "https://openagenda.com/castanet-tolosan/events/69666466_jam-irlande",
-  "source": "openagenda",
-  "confirme": true
  },
  {
   "id": "022b0a1f48942e8edab6dc8ef10f634dfa97d23d",

@@ -101,3 +101,32 @@ def detecter_type(*textes: str | None) -> str:
     if any(_motif(m).search(texte) for m in ["scene ouverte", "open mic", "openmic", "micro ouvert"]):
         return "scene_ouverte"
     return "jam"
+
+
+# Les 37 communes de Toulouse Métropole (zone couverte par le site, spec section 1).
+COMMUNES_METROPOLE = {
+    "aigrefeuille", "aucamville", "aussonne", "balma", "beaupuy", "beauzelle", "blagnac", "brax",
+    "bruguieres", "castelginest", "colomiers", "cornebarrieu", "cugnaux", "dremil-lafage",
+    "fenouillet", "flourens", "fonbeauzard", "gagnac-sur-garonne", "gratentour", "l'union",
+    "launaguet", "lespinasse", "mondonville", "mondouzil", "mons", "montrabe", "pibrac",
+    "pin-balma", "quint-fonsegrives", "saint-alban", "saint-jean", "saint-jory",
+    "saint-orens-de-gameville", "seilh", "toulouse", "tournefeuille", "villeneuve-tolosane",
+}
+_COMMUNE = re.compile(r"\b\d{5}\s+([^,\d]+)")
+
+
+def dans_la_metropole(adresse: str | None) -> bool:
+    """Lit la commune qui suit le code postal. Sans code postal lisible, on garde l'événement."""
+    m = _COMMUNE.search(adresse or "")
+    if not m:
+        return True
+    commune = re.sub(r"[\s-]+", "-", normaliser(m.group(1)).strip().replace("’", "'"))
+    commune = re.sub(r"^st-", "saint-", commune)
+    return commune in COMMUNES_METROPOLE
+
+
+def nettoyer_lieu(lieu: str, adresse: str | None) -> str:
+    """Certaines fiches OpenAgenda recopient l'adresse dans le nom du lieu."""
+    if adresse and adresse in lieu and lieu.strip() != adresse.strip():
+        return lieu.replace(adresse, "").strip(" ,-–")
+    return lieu
