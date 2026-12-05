@@ -1,21 +1,5 @@
 [
  {
-  "id": "dd461ead7dc6fba6ec04b8309fa08f4e6db1fca2",
-  "titre": "SESILHA [sésilio] : Prenez vos instruments, quels qu’il soient !",
-  "debut": "2026-12-04T18:30:00+01:00",
-  "fin": "2026-12-04T20:00:00+01:00",
-  "lieu": "COMDT",
-  "adresse": "5 Rue du Pont de Tounis, 31000 Toulouse",
-  "styles": [
-   "occitan"
-  ],
-  "type": "session_trad",
-  "prix": null,
-  "url": "https://metropole.toulouse.fr/agenda/sesilha-sesilio-prenez-vos-instruments-quels-quil-soient",
-  "source": "metropole",
-  "confirme": true
- },
- {
   "id": "30bf6119075cb39bcef80375e4628083935f2ed8",
   "titre": "Jam session du dimanche",
   "debut": "2026-12-06T20:00:00+01:00",
@@ -951,6 +935,22 @@
   "type": "scene_ouverte",
   "prix": null,
   "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "6d26faad811ac1fa3970162993b18e00923477cc",
+  "titre": "Jam, scène ouverte tous styles",
+  "debut": "2027-02-03T20:30:00+01:00",
+  "fin": null,
+  "lieu": "Le Chorus",
+  "adresse": "144 avenue de Muret, 31300 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": "https://allevents.in/toulouse/jam-sc%C3%A8ne-ouverte/200030830083532",
   "source": "recurrence",
   "confirme": false
  }
