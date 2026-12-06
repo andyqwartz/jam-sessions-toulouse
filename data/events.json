@@ -953,5 +953,71 @@
   "url": "https://allevents.in/toulouse/jam-sc%C3%A8ne-ouverte/200030830083532",
   "source": "recurrence",
   "confirme": false
+ },
+ {
+  "id": "132fc2a64776cacea904e009c93db58709b989e5",
+  "titre": "Blues Jam de la Toulouse Blues Society",
+  "debut": "2027-02-04T20:00:00+01:00",
+  "fin": null,
+  "lieu": "Le Biergarten",
+  "adresse": "18 allée des Champs Pinsons, 31650 Saint-Orens-de-Gameville",
+  "styles": [
+   "blues",
+   "rock"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": "https://toulousebluessociety.com/",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "4672fca477adf870332f43853ad23c93f889894e",
+  "titre": "La Jam de Betty Pop's, scène ouverte",
+  "debut": "2027-02-04T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Betty Pop's",
+  "adresse": "2 place du Ravelin, 31300 Toulouse",
+  "styles": [
+   "funk",
+   "tous"
+  ],
+  "type": "jam",
+  "prix": "gratuit",
+  "url": "https://bettypops.fr/",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "cccb2f009ef8f7b46127fcf862746a32d7ae324e",
+  "titre": "Music'Halle, jam session jazz",
+  "debut": "2027-02-04T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Le Taquin",
+  "adresse": "23 rue des Amidonniers, 31000 Toulouse",
+  "styles": [
+   "jazz"
+  ],
+  "type": "jam",
+  "prix": "entrée libre",
+  "url": "https://www.le-taquin.fr/programmation/music-halle-et-synchro-jam-session/",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "2f2e1e0c0aca28e86bcf2e4604eeda445198ffdc",
+  "titre": "Jazz session et scène ouverte",
+  "debut": "2027-02-04T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Ô Boudu Pont",
+  "adresse": null,
+  "styles": [
+   "jazz"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
  }
 ]
