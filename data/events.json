@@ -1,37 +1,5 @@
 [
  {
-  "id": "30bf6119075cb39bcef80375e4628083935f2ed8",
-  "titre": "Jam session du dimanche",
-  "debut": "2026-12-06T20:00:00+01:00",
-  "fin": null,
-  "lieu": "Pirouette",
-  "adresse": "1 rue Marthe Varsi, 31300 Toulouse",
-  "styles": [
-   "tous"
-  ],
-  "type": "jam",
-  "prix": null,
-  "url": null,
-  "source": "recurrence",
-  "confirme": false
- },
- {
-  "id": "a8d7ff1967401303b7966a775e5c44f94a5f59bb",
-  "titre": "Scène ouverte du dimanche",
-  "debut": "2026-12-06T20:00:00+01:00",
-  "fin": null,
-  "lieu": "Ô Bohem",
-  "adresse": "138 grande rue Saint-Michel, 31000 Toulouse",
-  "styles": [
-   "tous"
-  ],
-  "type": "scene_ouverte",
-  "prix": null,
-  "url": null,
-  "source": "recurrence",
-  "confirme": false
- },
- {
   "id": "9b4b9ed7c998ffb1c119601d91d91fdffdb504f9",
   "titre": "Jam, scène ouverte tous styles",
   "debut": "2026-12-09T20:30:00+01:00",
@@ -487,20 +455,20 @@
   "confirme": false
  },
  {
-  "id": "b8477ad6bfd9c957648ec88cd2fd83a2bcf2fe09",
-  "titre": "Music'Halle, jam session jazz",
+  "id": "f3b7a3df004dfb9efdd5f900f651a1efe5c67eb0",
+  "titre": "Music’Halle Jam Session avec David Pautric [Jazz]",
   "debut": "2027-01-07T21:00:00+01:00",
-  "fin": null,
+  "fin": "2027-01-07T23:00:00+01:00",
   "lieu": "Le Taquin",
   "adresse": "23 rue des Amidonniers, 31000 Toulouse",
   "styles": [
    "jazz"
   ],
   "type": "jam",
-  "prix": "entrée libre",
-  "url": "https://www.le-taquin.fr/programmation/music-halle-et-synchro-jam-session/",
-  "source": "recurrence",
-  "confirme": false
+  "prix": null,
+  "url": "https://www.le-taquin.fr/programmation/music-halle-jam-session-avec-david-pautric-2/?wcs_timestamp=1799355600",
+  "source": "taquin",
+  "confirme": true
  },
  {
   "id": "5b4ad63eaf0808c3c0775441b6fb6b1b2af05bc4",
@@ -1019,5 +987,22 @@
   "url": null,
   "source": "recurrence",
   "confirme": false
+ },
+ {
+  "id": "5948dd38c94f13e2e69540787aaa5a8f8d69d49a",
+  "titre": "SESILHA",
+  "debut": "2027-02-05T18:30:00+01:00",
+  "fin": "2027-02-05T22:30:00+01:00",
+  "lieu": "COMDT",
+  "adresse": "5 rue du Pont de Tounis, 31000 Toulouse",
+  "styles": [
+   "trad",
+   "occitan"
+  ],
+  "type": "session_trad",
+  "prix": null,
+  "url": "https://www.comdt.org/evenement/sesilha-2/",
+  "source": "comdt",
+  "confirme": true
  }
 ]
