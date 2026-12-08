@@ -81,6 +81,22 @@
   "confirme": false
  },
  {
+  "id": "398efeae7a11521bbce9f4da39dff9b0510ac632",
+  "titre": "Jam session",
+  "debut": "2026-12-11T20:00:00+01:00",
+  "fin": "2026-12-11T23:00:00+01:00",
+  "lieu": "8 rue du Pré vicinal",
+  "adresse": "8 rue du Pré vicinal, 31270 Cugnaux",
+  "styles": [
+   "tous"
+  ],
+  "type": "scene_ouverte",
+  "prix": "Gratuit",
+  "url": "https://www.ville-cugnaux.fr/agenda/jam-session-2/",
+  "source": "openagenda",
+  "confirme": true
+ },
+ {
   "id": "d94952bd4c25ab96a0b222cfd7f252575c90b0b9",
   "titre": "REsoNANces - Scène ouverte",
   "debut": "2026-12-12T18:00:00+01:00",
@@ -1003,6 +1019,22 @@
   "prix": null,
   "url": "https://www.comdt.org/evenement/sesilha-2/",
   "source": "comdt",
+  "confirme": true
+ },
+ {
+  "id": "2acddeaa603c119740c8c0281bac33b01faf9d33",
+  "titre": "Scène ouverte en deux parties",
+  "debut": "2027-02-06T18:00:00+01:00",
+  "fin": "2027-02-06T21:30:00+01:00",
+  "lieu": "Centre culturel Bonnefoy",
+  "adresse": "4 Rue Du Faubourg Bonnefoy 31500 toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "scene_ouverte",
+  "prix": "Gratuit, réservation conseillée pour chaque représentation",
+  "url": "https://openagenda.com/toulouse-centres-culturels/events/64516970_scene-ouverte-en-deux-parties",
+  "source": "openagenda",
   "confirme": true
  }
 ]
