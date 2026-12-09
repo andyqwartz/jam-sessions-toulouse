@@ -568,20 +568,20 @@
   "confirme": false
  },
  {
-  "id": "943eec470ac705c54784c2d3bd966710670a1032",
-  "titre": "Collectif FÔM, jam en mixité choisie",
+  "id": "d25a06f1cec70695a2701bb05883bb0e3911e0c1",
+  "titre": "COLLECTIF FÔM - JAM #5 [Multi-styles]",
   "debut": "2027-01-13T21:00:00+01:00",
-  "fin": null,
+  "fin": "2027-01-13T23:00:00+01:00",
   "lieu": "Le Taquin",
   "adresse": "23 rue des Amidonniers, 31000 Toulouse",
   "styles": [
    "tous"
   ],
   "type": "jam",
-  "prix": "gratuit",
-  "url": "https://www.le-taquin.fr/concerts-a-venir/",
-  "source": "recurrence",
-  "confirme": false
+  "prix": null,
+  "url": "https://www.le-taquin.fr/programmation/collectif-fom-jam3-2-2-2/?wcs_timestamp=1799874000",
+  "source": "taquin",
+  "confirme": true
  },
  {
   "id": "b1cebbfab8644a01563ae83bf9fbae03a2dd248a",
@@ -615,6 +615,23 @@
   "url": "https://bettypops.fr/",
   "source": "recurrence",
   "confirme": false
+ },
+ {
+  "id": "00aaf5c20eb7d9d9694fb94eadf150593fb5e983",
+  "titre": "Gabriel DELMAS invite Kevin REVEYRAND + JAM [Jazz Groove]",
+  "debut": "2027-01-14T21:00:00+01:00",
+  "fin": "2027-01-14T23:00:00+01:00",
+  "lieu": "Le Taquin",
+  "adresse": "23 rue des Amidonniers, 31000 Toulouse",
+  "styles": [
+   "jazz",
+   "groove"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": "https://www.le-taquin.fr/programmation/gabriel-delmas-invite-kevin-reveyrand-et-jam/?wcs_timestamp=1799960400",
+  "source": "taquin",
+  "confirme": true
  },
  {
   "id": "5dd9d32a509ed1a7fd3e8315d5b2c954f6e43bf3",
@@ -1036,5 +1053,37 @@
   "url": "https://openagenda.com/toulouse-centres-culturels/events/64516970_scene-ouverte-en-deux-parties",
   "source": "openagenda",
   "confirme": true
+ },
+ {
+  "id": "c49fea8d7ca302c266c77a6de405d0117220c0c7",
+  "titre": "Jam session du dimanche",
+  "debut": "2027-02-07T20:00:00+01:00",
+  "fin": null,
+  "lieu": "Pirouette",
+  "adresse": "1 rue Marthe Varsi, 31300 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "4d53114aa1b8750e0e56d44fa981c2f656c4a32e",
+  "titre": "Scène ouverte du dimanche",
+  "debut": "2027-02-07T20:00:00+01:00",
+  "fin": null,
+  "lieu": "Ô Bohem",
+  "adresse": "138 grande rue Saint-Michel, 31000 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "scene_ouverte",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
  }
 ]
