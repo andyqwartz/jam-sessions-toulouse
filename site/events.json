@@ -1,37 +1,5 @@
 [
  {
-  "id": "9b4b9ed7c998ffb1c119601d91d91fdffdb504f9",
-  "titre": "Jam, scène ouverte tous styles",
-  "debut": "2026-12-09T20:30:00+01:00",
-  "fin": null,
-  "lieu": "Le Chorus",
-  "adresse": "144 avenue de Muret, 31300 Toulouse",
-  "styles": [
-   "tous"
-  ],
-  "type": "jam",
-  "prix": null,
-  "url": "https://allevents.in/toulouse/jam-sc%C3%A8ne-ouverte/200030830083532",
-  "source": "recurrence",
-  "confirme": false
- },
- {
-  "id": "8798c430de7d99cf5883cba0d874763ecd4dc0c2",
-  "titre": "COLLECTIF FÔM - JAM #4 [Multi-styles]",
-  "debut": "2026-12-09T21:00:00+01:00",
-  "fin": "2026-12-09T23:00:00+01:00",
-  "lieu": "Le Taquin",
-  "adresse": "23 rue des Amidonniers, 31000 Toulouse",
-  "styles": [
-   "tous"
-  ],
-  "type": "jam",
-  "prix": null,
-  "url": "https://www.le-taquin.fr/programmation/collectif-fom-jam3-2-2/?wcs_timestamp=1796850000",
-  "source": "taquin",
-  "confirme": true
- },
- {
   "id": "1de0dc738c2798ff969d56b32bc110beae23a539",
   "titre": "Jam bluegrass (Bluegrassoulet)",
   "debut": "2026-12-10T19:30:00+01:00",
