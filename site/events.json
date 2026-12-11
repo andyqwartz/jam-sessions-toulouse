@@ -1,54 +1,5 @@
 [
  {
-  "id": "1de0dc738c2798ff969d56b32bc110beae23a539",
-  "titre": "Jam bluegrass (Bluegrassoulet)",
-  "debut": "2026-12-10T19:30:00+01:00",
-  "fin": null,
-  "lieu": "Kalimera",
-  "adresse": "15 rue de Toul, 31000 Toulouse",
-  "styles": [
-   "bluegrass"
-  ],
-  "type": "jam",
-  "prix": null,
-  "url": "https://france-bluegrass.fr/france-bluegrass-jams.php?bluegrass-jam=134",
-  "source": "recurrence",
-  "confirme": false
- },
- {
-  "id": "ac144f810eaf56e0804008f5b20ecbad6dcb52c9",
-  "titre": "La Jam de Betty Pop's, scène ouverte",
-  "debut": "2026-12-10T21:00:00+01:00",
-  "fin": null,
-  "lieu": "Betty Pop's",
-  "adresse": "2 place du Ravelin, 31300 Toulouse",
-  "styles": [
-   "funk",
-   "tous"
-  ],
-  "type": "jam",
-  "prix": "gratuit",
-  "url": "https://bettypops.fr/",
-  "source": "recurrence",
-  "confirme": false
- },
- {
-  "id": "c07cd35ecc2cf7d205e058f2f09790b8e54348a4",
-  "titre": "Jazz session et scène ouverte",
-  "debut": "2026-12-10T21:00:00+01:00",
-  "fin": null,
-  "lieu": "Ô Boudu Pont",
-  "adresse": null,
-  "styles": [
-   "jazz"
-  ],
-  "type": "jam",
-  "prix": null,
-  "url": null,
-  "source": "recurrence",
-  "confirme": false
- },
- {
   "id": "398efeae7a11521bbce9f4da39dff9b0510ac632",
   "titre": "Jam session",
   "debut": "2026-12-11T20:00:00+01:00",
