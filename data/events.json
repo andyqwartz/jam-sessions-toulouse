@@ -1,21 +1,5 @@
 [
  {
-  "id": "398efeae7a11521bbce9f4da39dff9b0510ac632",
-  "titre": "Jam session",
-  "debut": "2026-12-11T20:00:00+01:00",
-  "fin": "2026-12-11T23:00:00+01:00",
-  "lieu": "8 rue du Pré vicinal",
-  "adresse": "8 rue du Pré vicinal, 31270 Cugnaux",
-  "styles": [
-   "tous"
-  ],
-  "type": "scene_ouverte",
-  "prix": "Gratuit",
-  "url": "https://www.ville-cugnaux.fr/agenda/jam-session-2/",
-  "source": "openagenda",
-  "confirme": true
- },
- {
   "id": "d94952bd4c25ab96a0b222cfd7f252575c90b0b9",
   "titre": "REsoNANces - Scène ouverte",
   "debut": "2026-12-12T18:00:00+01:00",
@@ -1002,6 +986,38 @@
   "type": "scene_ouverte",
   "prix": null,
   "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "3efdce2226e1ca4525393bb0d63b66fbab161402",
+  "titre": "Jam, scène ouverte tous styles",
+  "debut": "2027-02-10T20:30:00+01:00",
+  "fin": null,
+  "lieu": "Le Chorus",
+  "adresse": "144 avenue de Muret, 31300 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": "https://allevents.in/toulouse/jam-sc%C3%A8ne-ouverte/200030830083532",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "ba5676c2e7f5437572874e0a67bc3c75bb7279d1",
+  "titre": "Collectif FÔM, jam en mixité choisie",
+  "debut": "2027-02-10T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Le Taquin",
+  "adresse": "23 rue des Amidonniers, 31000 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": "gratuit",
+  "url": "https://www.le-taquin.fr/concerts-a-venir/",
   "source": "recurrence",
   "confirme": false
  }
