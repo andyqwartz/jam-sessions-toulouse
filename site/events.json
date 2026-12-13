@@ -1,21 +1,5 @@
 [
  {
-  "id": "d94952bd4c25ab96a0b222cfd7f252575c90b0b9",
-  "titre": "REsoNANces - Scène ouverte",
-  "debut": "2026-12-12T18:00:00+01:00",
-  "fin": "2026-12-12T22:00:00+01:00",
-  "lieu": "Centre culturel Renan",
-  "adresse": "5 chemin d'Audibert 31200 Toulouse",
-  "styles": [
-   "tous"
-  ],
-  "type": "scene_ouverte",
-  "prix": "Gratuit",
-  "url": "https://openagenda.com/toulouse-centres-culturels/events/76844665_resonances-scene-ouverte",
-  "source": "openagenda",
-  "confirme": true
- },
- {
   "id": "987f443b16b9b0e89fa6def03b2b82ff0715ac44",
   "titre": "Jam session du dimanche",
   "debut": "2026-12-13T20:00:00+01:00",
@@ -1018,6 +1002,55 @@
   "type": "jam",
   "prix": "gratuit",
   "url": "https://www.le-taquin.fr/concerts-a-venir/",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "933e68a5ebc94b84bf701253250a3271d2ffd675",
+  "titre": "Jam bluegrass (Bluegrassoulet)",
+  "debut": "2027-02-11T19:30:00+01:00",
+  "fin": null,
+  "lieu": "Kalimera",
+  "adresse": "15 rue de Toul, 31000 Toulouse",
+  "styles": [
+   "bluegrass"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": "https://france-bluegrass.fr/france-bluegrass-jams.php?bluegrass-jam=134",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "81c20ec0af6591703c5b6c3bee2dd3a64b5f34f2",
+  "titre": "La Jam de Betty Pop's, scène ouverte",
+  "debut": "2027-02-11T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Betty Pop's",
+  "adresse": "2 place du Ravelin, 31300 Toulouse",
+  "styles": [
+   "funk",
+   "tous"
+  ],
+  "type": "jam",
+  "prix": "gratuit",
+  "url": "https://bettypops.fr/",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "afc997e278635fd3320e67892512e22a4cc724f2",
+  "titre": "Jazz session et scène ouverte",
+  "debut": "2027-02-11T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Ô Boudu Pont",
+  "adresse": null,
+  "styles": [
+   "jazz"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": null,
   "source": "recurrence",
   "confirme": false
  }
