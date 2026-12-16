@@ -1021,5 +1021,37 @@
   "url": null,
   "source": "recurrence",
   "confirme": false
+ },
+ {
+  "id": "625f8872001742dd763e834c08ba72f3eec641b5",
+  "titre": "Jam session du dimanche",
+  "debut": "2027-02-14T20:00:00+01:00",
+  "fin": null,
+  "lieu": "Pirouette",
+  "adresse": "1 rue Marthe Varsi, 31300 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "695afd1c06c93a50917f402a57e68568a9bab95c",
+  "titre": "Scène ouverte du dimanche",
+  "debut": "2027-02-14T20:00:00+01:00",
+  "fin": null,
+  "lieu": "Ô Bohem",
+  "adresse": "138 grande rue Saint-Michel, 31000 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "scene_ouverte",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
  }
 ]
