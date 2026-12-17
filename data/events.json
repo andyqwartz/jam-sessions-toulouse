@@ -1,21 +1,5 @@
 [
  {
-  "id": "51b73e15f50057b76b13d24c039bd8e7534a9609",
-  "titre": "Jam, scène ouverte tous styles",
-  "debut": "2026-12-16T20:30:00+01:00",
-  "fin": null,
-  "lieu": "Le Chorus",
-  "adresse": "144 avenue de Muret, 31300 Toulouse",
-  "styles": [
-   "tous"
-  ],
-  "type": "jam",
-  "prix": null,
-  "url": "https://allevents.in/toulouse/jam-sc%C3%A8ne-ouverte/200030830083532",
-  "source": "recurrence",
-  "confirme": false
- },
- {
   "id": "bb19a77156cad18d63355e965646f2cb0c1fdf58",
   "titre": "CANTADA",
   "debut": "2026-12-17T20:30:00+01:00",
