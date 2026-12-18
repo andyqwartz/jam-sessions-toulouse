@@ -1,55 +1,5 @@
 [
  {
-  "id": "bb19a77156cad18d63355e965646f2cb0c1fdf58",
-  "titre": "CANTADA",
-  "debut": "2026-12-17T20:30:00+01:00",
-  "fin": "2026-12-17T20:30:00+01:00",
-  "lieu": "COMDT",
-  "adresse": "5 rue du Pont de Tounis, 31000 Toulouse",
-  "styles": [
-   "trad",
-   "occitan"
-  ],
-  "type": "session_trad",
-  "prix": null,
-  "url": "https://www.comdt.org/evenement/cantade-3/",
-  "source": "comdt",
-  "confirme": true
- },
- {
-  "id": "d6de91f41a393b55c3e4a1aa4d716b78ab4b8465",
-  "titre": "La Jam de Betty Pop's, scène ouverte",
-  "debut": "2026-12-17T21:00:00+01:00",
-  "fin": null,
-  "lieu": "Betty Pop's",
-  "adresse": "2 place du Ravelin, 31300 Toulouse",
-  "styles": [
-   "funk",
-   "tous"
-  ],
-  "type": "jam",
-  "prix": "gratuit",
-  "url": "https://bettypops.fr/",
-  "source": "recurrence",
-  "confirme": false
- },
- {
-  "id": "bf755232721c6e16c5e31536621b4a1ce4d0152f",
-  "titre": "Jazz session et scène ouverte",
-  "debut": "2026-12-17T21:00:00+01:00",
-  "fin": null,
-  "lieu": "Ô Boudu Pont",
-  "adresse": null,
-  "styles": [
-   "jazz"
-  ],
-  "type": "jam",
-  "prix": null,
-  "url": null,
-  "source": "recurrence",
-  "confirme": false
- },
- {
   "id": "022b0a1f48942e8edab6dc8ef10f634dfa97d23d",
   "titre": "Jam session du dimanche",
   "debut": "2026-12-20T20:00:00+01:00",
