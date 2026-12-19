@@ -779,20 +779,20 @@
   "confirme": false
  },
  {
-  "id": "cccb2f009ef8f7b46127fcf862746a32d7ae324e",
-  "titre": "Music'Halle, jam session jazz",
+  "id": "91bcc0d02079b4f4803500d5789279098b3664b6",
+  "titre": "Music'Halle Jam - \"Les Ateliers de L'impro\" [Musiques à improviser]",
   "debut": "2027-02-04T21:00:00+01:00",
-  "fin": null,
+  "fin": "2027-02-04T23:00:00+01:00",
   "lieu": "Le Taquin",
   "adresse": "23 rue des Amidonniers, 31000 Toulouse",
   "styles": [
    "jazz"
   ],
   "type": "jam",
-  "prix": "entrée libre",
-  "url": "https://www.le-taquin.fr/programmation/music-halle-et-synchro-jam-session/",
-  "source": "recurrence",
-  "confirme": false
+  "prix": null,
+  "url": "https://www.le-taquin.fr/programmation/music-halle-jam-session-avec-david-pautric-2-2/?wcs_timestamp=1801774800",
+  "source": "taquin",
+  "confirme": true
  },
  {
   "id": "2f2e1e0c0aca28e86bcf2e4604eeda445198ffdc",
@@ -985,6 +985,22 @@
   "type": "scene_ouverte",
   "prix": null,
   "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "388583867deaec27e6be2251461a8b4558ef3bfb",
+  "titre": "Jam, scène ouverte tous styles",
+  "debut": "2027-02-17T20:30:00+01:00",
+  "fin": null,
+  "lieu": "Le Chorus",
+  "adresse": "144 avenue de Muret, 31300 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": "https://allevents.in/toulouse/jam-sc%C3%A8ne-ouverte/200030830083532",
   "source": "recurrence",
   "confirme": false
  }
