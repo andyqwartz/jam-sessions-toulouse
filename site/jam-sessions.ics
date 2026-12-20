@@ -58,7 +58,7 @@ BEGIN:VEVENT
 SUMMARY:Jam session du dimanche (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20261220T200000
 DTEND;TZID=Europe/Paris:20261220T230000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:022b0a1f48942e8edab6dc8ef10f634dfa97d23d
 DESCRIPTION:Styles : tous\nHoraire à confirmer auprès du lieu.
 LOCATION:Pirouette\, 1 rue Marthe Varsi\, 31300 Toulouse
@@ -67,7 +67,7 @@ BEGIN:VEVENT
 SUMMARY:Scène ouverte du dimanche (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20261220T200000
 DTEND;TZID=Europe/Paris:20261220T230000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:0caf9ba63f5a6c03f71e387bc3ec06bb86029ef1
 DESCRIPTION:Styles : tous\nHoraire à confirmer auprès du lieu.
 LOCATION:Ô Bohem\, 138 grande rue Saint-Michel\, 31000 Toulouse
@@ -76,7 +76,7 @@ BEGIN:VEVENT
 SUMMARY:Jam\, scène ouverte tous styles (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20261223T203000
 DTEND;TZID=Europe/Paris:20261223T233000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:094e6015b2d88b8ad00da30dd6123190c0827421
 DESCRIPTION:Styles : tous\nHoraire à confirmer auprès du lieu.
 LOCATION:Le Chorus\, 144 avenue de Muret\, 31300 Toulouse
@@ -86,7 +86,7 @@ BEGIN:VEVENT
 SUMMARY:La Jam de Betty Pop's\, scène ouverte (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20261224T210000
 DTEND;TZID=Europe/Paris:20261225T000000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:75b15dae7470530949f1ee92e9f3afe51d38aa10
 DESCRIPTION:Styles : funk\, tous\nPrix : gratuit\nHoraire à confirmer aup
  rès du lieu.
@@ -97,7 +97,7 @@ BEGIN:VEVENT
 SUMMARY:Nuit de la Pleine Lune\, scène ouverte (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20261224T210000
 DTEND;TZID=Europe/Paris:20261225T000000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:c6e2b3a5e75704d2bb1d6e66f5f4068778741126
 DESCRIPTION:Styles : pluridisciplinaire\nPrix : 4 €\nHoraire à confirme
  r auprès du lieu.
@@ -108,7 +108,7 @@ BEGIN:VEVENT
 SUMMARY:Jazz session et scène ouverte (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20261224T210000
 DTEND;TZID=Europe/Paris:20261225T000000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:c16737f53792b2789c6b53069c14c5f252b2b484
 DESCRIPTION:Styles : jazz\nHoraire à confirmer auprès du lieu.
 LOCATION:Ô Boudu Pont
@@ -117,7 +117,7 @@ BEGIN:VEVENT
 SUMMARY:Jam session du dimanche (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20261227T200000
 DTEND;TZID=Europe/Paris:20261227T230000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:193193c7a6cdd5dfdaff619a0e59819c318343f5
 DESCRIPTION:Styles : tous\nHoraire à confirmer auprès du lieu.
 LOCATION:Pirouette\, 1 rue Marthe Varsi\, 31300 Toulouse
@@ -126,7 +126,7 @@ BEGIN:VEVENT
 SUMMARY:Scène ouverte du dimanche (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20261227T200000
 DTEND;TZID=Europe/Paris:20261227T230000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:59899a20cdfd079c089fefd0a4ef02cc6389f9fd
 DESCRIPTION:Styles : tous\nHoraire à confirmer auprès du lieu.
 LOCATION:Ô Bohem\, 138 grande rue Saint-Michel\, 31000 Toulouse
@@ -135,7 +135,7 @@ BEGIN:VEVENT
 SUMMARY:Jam\, scène ouverte tous styles (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20261230T203000
 DTEND;TZID=Europe/Paris:20261230T233000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:006c0f9ff438626deb969f95bc2e429adb5e9632
 DESCRIPTION:Styles : tous\nHoraire à confirmer auprès du lieu.
 LOCATION:Le Chorus\, 144 avenue de Muret\, 31300 Toulouse
@@ -145,7 +145,7 @@ BEGIN:VEVENT
 SUMMARY:La Jam de Betty Pop's\, scène ouverte (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20261231T210000
 DTEND;TZID=Europe/Paris:20270101T000000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:5bc7d5572422fb9c783784f194e41456459c2e37
 DESCRIPTION:Styles : funk\, tous\nPrix : gratuit\nHoraire à confirmer aup
  rès du lieu.
@@ -156,16 +156,27 @@ BEGIN:VEVENT
 SUMMARY:Jazz session et scène ouverte (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20261231T210000
 DTEND;TZID=Europe/Paris:20270101T000000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:edde174f8f45427e21d3c0b486bf4e7cc03a555e
 DESCRIPTION:Styles : jazz\nHoraire à confirmer auprès du lieu.
 LOCATION:Ô Boudu Pont
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Sesilha\, session occitane acoustique (horaire à confirmer)
+DTSTART;TZID=Europe/Paris:20270101T183000
+DTEND;TZID=Europe/Paris:20270101T213000
+DTSTAMP:20261220T101445Z
+UID:745b378cb1a351f57022754529dae330d11c623f
+DESCRIPTION:Styles : trad\, occitan\nPrix : gratuit\nHoraire à confirmer 
+ auprès du lieu.
+LOCATION:COMDT\, 5 rue du Pont de Tounis\, 31000 Toulouse
+URL:https://www.comdt.org/evenement/sesilha/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Jam session du dimanche (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270103T200000
 DTEND;TZID=Europe/Paris:20270103T230000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:058479751e69afc0808db2521e88cd49a46a1010
 DESCRIPTION:Styles : tous\nHoraire à confirmer auprès du lieu.
 LOCATION:Pirouette\, 1 rue Marthe Varsi\, 31300 Toulouse
@@ -174,7 +185,7 @@ BEGIN:VEVENT
 SUMMARY:Scène ouverte du dimanche (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270103T200000
 DTEND;TZID=Europe/Paris:20270103T230000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:3683628136827b928afde877ea02f564c548bea6
 DESCRIPTION:Styles : tous\nHoraire à confirmer auprès du lieu.
 LOCATION:Ô Bohem\, 138 grande rue Saint-Michel\, 31000 Toulouse
@@ -183,7 +194,7 @@ BEGIN:VEVENT
 SUMMARY:Jam\, scène ouverte tous styles (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270106T203000
 DTEND;TZID=Europe/Paris:20270106T233000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:b5c52604dbd4ff7ee126b5d34d67601b2c44a7d1
 DESCRIPTION:Styles : tous\nHoraire à confirmer auprès du lieu.
 LOCATION:Le Chorus\, 144 avenue de Muret\, 31300 Toulouse
@@ -193,7 +204,7 @@ BEGIN:VEVENT
 SUMMARY:Blues Jam de la Toulouse Blues Society (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270107T200000
 DTEND;TZID=Europe/Paris:20270107T230000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:d37de9233010282f10147bc0274d95931c788832
 DESCRIPTION:Styles : blues\, rock\nHoraire à confirmer auprès du lieu.
 LOCATION:Le Biergarten\, 18 allée des Champs Pinsons\, 31650 Saint-Orens-
@@ -204,7 +215,7 @@ BEGIN:VEVENT
 SUMMARY:La Jam de Betty Pop's\, scène ouverte (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270107T210000
 DTEND;TZID=Europe/Paris:20270108T000000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:c602ddf72c5a282660a19a09fc347fd5d91954f2
 DESCRIPTION:Styles : funk\, tous\nPrix : gratuit\nHoraire à confirmer aup
  rès du lieu.
@@ -215,7 +226,7 @@ BEGIN:VEVENT
 SUMMARY:Music’Halle Jam Session avec David Pautric [Jazz]
 DTSTART;TZID=Europe/Paris:20270107T210000
 DTEND;TZID=Europe/Paris:20270107T230000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:f3b7a3df004dfb9efdd5f900f651a1efe5c67eb0
 DESCRIPTION:Styles : jazz
 LOCATION:Le Taquin\, 23 rue des Amidonniers\, 31000 Toulouse
@@ -226,7 +237,7 @@ BEGIN:VEVENT
 SUMMARY:Jazz session et scène ouverte (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270107T210000
 DTEND;TZID=Europe/Paris:20270108T000000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:5b4ad63eaf0808c3c0775441b6fb6b1b2af05bc4
 DESCRIPTION:Styles : jazz\nHoraire à confirmer auprès du lieu.
 LOCATION:Ô Boudu Pont
@@ -235,7 +246,7 @@ BEGIN:VEVENT
 SUMMARY:SESILHA
 DTSTART;TZID=Europe/Paris:20270108T183000
 DTEND;TZID=Europe/Paris:20270108T223000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:6cc3b08282aa44cd6d84af1554fbf744d428cf1c
 DESCRIPTION:Styles : trad\, occitan
 LOCATION:COMDT\, 5 rue du Pont de Tounis\, 31000 Toulouse
@@ -245,7 +256,7 @@ BEGIN:VEVENT
 SUMMARY:Jam session du dimanche (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270110T200000
 DTEND;TZID=Europe/Paris:20270110T230000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:9e3bec216995a30e5f1dfc67cad3234b675d9503
 DESCRIPTION:Styles : tous\nHoraire à confirmer auprès du lieu.
 LOCATION:Pirouette\, 1 rue Marthe Varsi\, 31300 Toulouse
@@ -254,7 +265,7 @@ BEGIN:VEVENT
 SUMMARY:Scène ouverte du dimanche (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270110T200000
 DTEND;TZID=Europe/Paris:20270110T230000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:3df91573e3b3917b2292c946de773a11c4c24d77
 DESCRIPTION:Styles : tous\nHoraire à confirmer auprès du lieu.
 LOCATION:Ô Bohem\, 138 grande rue Saint-Michel\, 31000 Toulouse
@@ -263,7 +274,7 @@ BEGIN:VEVENT
 SUMMARY:Jam\, scène ouverte tous styles (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270113T203000
 DTEND;TZID=Europe/Paris:20270113T233000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:15e749966c7f5e08ed35047bcb20daa51d5f4bf8
 DESCRIPTION:Styles : tous\nHoraire à confirmer auprès du lieu.
 LOCATION:Le Chorus\, 144 avenue de Muret\, 31300 Toulouse
@@ -273,7 +284,7 @@ BEGIN:VEVENT
 SUMMARY:COLLECTIF FÔM - JAM #5 [Multi-styles]
 DTSTART;TZID=Europe/Paris:20270113T210000
 DTEND;TZID=Europe/Paris:20270113T230000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:d25a06f1cec70695a2701bb05883bb0e3911e0c1
 DESCRIPTION:Styles : tous
 LOCATION:Le Taquin\, 23 rue des Amidonniers\, 31000 Toulouse
@@ -284,7 +295,7 @@ BEGIN:VEVENT
 SUMMARY:Jam bluegrass (Bluegrassoulet) (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270114T193000
 DTEND;TZID=Europe/Paris:20270114T223000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:b1cebbfab8644a01563ae83bf9fbae03a2dd248a
 DESCRIPTION:Styles : bluegrass\nHoraire à confirmer auprès du lieu.
 LOCATION:Kalimera\, 15 rue de Toul\, 31000 Toulouse
@@ -295,7 +306,7 @@ BEGIN:VEVENT
 SUMMARY:La Jam de Betty Pop's\, scène ouverte (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270114T210000
 DTEND;TZID=Europe/Paris:20270115T000000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:159da7821e3a43eb8c02a87f037682f17d5e4806
 DESCRIPTION:Styles : funk\, tous\nPrix : gratuit\nHoraire à confirmer aup
  rès du lieu.
@@ -306,7 +317,7 @@ BEGIN:VEVENT
 SUMMARY:Gabriel DELMAS invite Kevin REVEYRAND + JAM [Jazz Groove]
 DTSTART;TZID=Europe/Paris:20270114T210000
 DTEND;TZID=Europe/Paris:20270114T230000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:00aaf5c20eb7d9d9694fb94eadf150593fb5e983
 DESCRIPTION:Styles : jazz\, groove
 LOCATION:Le Taquin\, 23 rue des Amidonniers\, 31000 Toulouse
@@ -317,7 +328,7 @@ BEGIN:VEVENT
 SUMMARY:Jazz session et scène ouverte (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270114T210000
 DTEND;TZID=Europe/Paris:20270115T000000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:5dd9d32a509ed1a7fd3e8315d5b2c954f6e43bf3
 DESCRIPTION:Styles : jazz\nHoraire à confirmer auprès du lieu.
 LOCATION:Ô Boudu Pont
@@ -326,7 +337,7 @@ BEGIN:VEVENT
 SUMMARY:Jam session du dimanche (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270117T200000
 DTEND;TZID=Europe/Paris:20270117T230000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:c2e5bef7b0fa1bd6179d4bcf4fd5809f379bbad3
 DESCRIPTION:Styles : tous\nHoraire à confirmer auprès du lieu.
 LOCATION:Pirouette\, 1 rue Marthe Varsi\, 31300 Toulouse
@@ -335,7 +346,7 @@ BEGIN:VEVENT
 SUMMARY:Scène ouverte du dimanche (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270117T200000
 DTEND;TZID=Europe/Paris:20270117T230000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:31ce14354bcaa2038807a6de9509a3414b44fa70
 DESCRIPTION:Styles : tous\nHoraire à confirmer auprès du lieu.
 LOCATION:Ô Bohem\, 138 grande rue Saint-Michel\, 31000 Toulouse
@@ -344,7 +355,7 @@ BEGIN:VEVENT
 SUMMARY:Jam\, scène ouverte tous styles (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270120T203000
 DTEND;TZID=Europe/Paris:20270120T233000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:3c14f8fb2eff85e60b8933e1c32f6bb99ef66f2a
 DESCRIPTION:Styles : tous\nHoraire à confirmer auprès du lieu.
 LOCATION:Le Chorus\, 144 avenue de Muret\, 31300 Toulouse
@@ -354,7 +365,7 @@ BEGIN:VEVENT
 SUMMARY:La Jam de Betty Pop's\, scène ouverte (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270121T210000
 DTEND;TZID=Europe/Paris:20270122T000000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:fa476247d8a861f091bce727b41a849300c5ec9f
 DESCRIPTION:Styles : funk\, tous\nPrix : gratuit\nHoraire à confirmer aup
  rès du lieu.
@@ -365,7 +376,7 @@ BEGIN:VEVENT
 SUMMARY:Jazz session et scène ouverte (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270121T210000
 DTEND;TZID=Europe/Paris:20270122T000000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:ce96ccf882288a291ce2e22dd0d702aab43575af
 DESCRIPTION:Styles : jazz\nHoraire à confirmer auprès du lieu.
 LOCATION:Ô Boudu Pont
@@ -374,7 +385,7 @@ BEGIN:VEVENT
 SUMMARY:CANTADA
 DTSTART;TZID=Europe/Paris:20270122T183000
 DTEND;TZID=Europe/Paris:20270122T223000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:2cc4d4a264955255937c5417ce6d1f9ddda321c5
 DESCRIPTION:Styles : occitan
 LOCATION:COMDT\, 5 rue du Pont de Tounis\, 31000 Toulouse
@@ -384,7 +395,7 @@ BEGIN:VEVENT
 SUMMARY:Nuit de la Pleine Lune\, scène ouverte (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270122T210000
 DTEND;TZID=Europe/Paris:20270123T000000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:89df5933021a6bfb17b4fd384e68aa077ff69ed0
 DESCRIPTION:Styles : pluridisciplinaire\nPrix : 4 €\nHoraire à confirme
  r auprès du lieu.
@@ -395,7 +406,7 @@ BEGIN:VEVENT
 SUMMARY:Nuit de la lecture - Scène ouverte musicale
 DTSTART;TZID=Europe/Paris:20270123T143000
 DTEND;TZID=Europe/Paris:20270123T163000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:9f3e3027c3c8e9f69ff1db410dc2c612edcbd4f1
 DESCRIPTION:Styles : tous
 LOCATION:Médiathèque José Cabanis\, 1 All Jacques Chaban-Delmas\, 31500
@@ -407,7 +418,7 @@ BEGIN:VEVENT
 SUMMARY:Nuit de la lecture - Scène ouverte musicale
 DTSTART;TZID=Europe/Paris:20270124T143000
 DTEND;TZID=Europe/Paris:20270124T163000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:06ee29b2db9cb11ee9b7d26d6c42b6fc386d9b0f
 DESCRIPTION:Styles : tous
 LOCATION:Médiathèque José Cabanis\, 1 All Jacques Chaban-Delmas\, 31500
@@ -419,7 +430,7 @@ BEGIN:VEVENT
 SUMMARY:Jam session du dimanche (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270124T200000
 DTEND;TZID=Europe/Paris:20270124T230000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:8f99175181e0b717f572a186a7ec517d7c254c9a
 DESCRIPTION:Styles : tous\nHoraire à confirmer auprès du lieu.
 LOCATION:Pirouette\, 1 rue Marthe Varsi\, 31300 Toulouse
@@ -428,7 +439,7 @@ BEGIN:VEVENT
 SUMMARY:Scène ouverte du dimanche (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270124T200000
 DTEND;TZID=Europe/Paris:20270124T230000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:a7c7b25122cf2e8923944beb53602533767fb063
 DESCRIPTION:Styles : tous\nHoraire à confirmer auprès du lieu.
 LOCATION:Ô Bohem\, 138 grande rue Saint-Michel\, 31000 Toulouse
@@ -437,7 +448,7 @@ BEGIN:VEVENT
 SUMMARY:Soirée conviviale Émergences
 DTSTART;TZID=Europe/Paris:20270126T183000
 DTEND;TZID=Europe/Paris:20270126T200000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:886c31cc08e0e57ca9f020c71d90d372eb2dee39
 DESCRIPTION:Styles : tous\nPrix : Entrée libre
 LOCATION:Centre culturel Soupetard\, 63 Chemin de Heredia\, 31500 Toulouse
@@ -449,7 +460,7 @@ BEGIN:VEVENT
 SUMMARY:Jam\, scène ouverte tous styles (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270127T203000
 DTEND;TZID=Europe/Paris:20270127T233000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:e7442d28e2f0bd49ecd7f291cc6537cae05236bf
 DESCRIPTION:Styles : tous\nHoraire à confirmer auprès du lieu.
 LOCATION:Le Chorus\, 144 avenue de Muret\, 31300 Toulouse
@@ -460,7 +471,7 @@ SUMMARY:Serada musicaire·as dançaire·as / Rencontre musicien·nes danse
  ur·ses
 DTSTART;TZID=Europe/Paris:20270128T203000
 DTEND;TZID=Europe/Paris:20270128T233000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:03557d7ba6d1558f91c741ad64ea1c7f25c541de
 DESCRIPTION:Styles : occitan
 LOCATION:COMDT\, 5 rue du Pont de Tounis\, 31000 Toulouse
@@ -471,7 +482,7 @@ BEGIN:VEVENT
 SUMMARY:La Jam de Betty Pop's\, scène ouverte (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270128T210000
 DTEND;TZID=Europe/Paris:20270129T000000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:6343de3c38b7923de0725ecc28f0817c0afbbb03
 DESCRIPTION:Styles : funk\, tous\nPrix : gratuit\nHoraire à confirmer aup
  rès du lieu.
@@ -482,7 +493,7 @@ BEGIN:VEVENT
 SUMMARY:Jazz session et scène ouverte (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270128T210000
 DTEND;TZID=Europe/Paris:20270129T000000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:faaf87ec9776a61362c2a194b0d63b4298fab69f
 DESCRIPTION:Styles : jazz\nHoraire à confirmer auprès du lieu.
 LOCATION:Ô Boudu Pont
@@ -491,7 +502,7 @@ BEGIN:VEVENT
 SUMMARY:Jam session du dimanche (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270131T200000
 DTEND;TZID=Europe/Paris:20270131T230000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:9dee37c3f18d6e4ba3c6bc74294cc2fc51bca309
 DESCRIPTION:Styles : tous\nHoraire à confirmer auprès du lieu.
 LOCATION:Pirouette\, 1 rue Marthe Varsi\, 31300 Toulouse
@@ -500,7 +511,7 @@ BEGIN:VEVENT
 SUMMARY:Scène ouverte du dimanche (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270131T200000
 DTEND;TZID=Europe/Paris:20270131T230000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:8d08cbdb224557d14c833c3804e9bd5e6e2cab3e
 DESCRIPTION:Styles : tous\nHoraire à confirmer auprès du lieu.
 LOCATION:Ô Bohem\, 138 grande rue Saint-Michel\, 31000 Toulouse
@@ -509,7 +520,7 @@ BEGIN:VEVENT
 SUMMARY:Jam\, scène ouverte tous styles (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270203T203000
 DTEND;TZID=Europe/Paris:20270203T233000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:6d26faad811ac1fa3970162993b18e00923477cc
 DESCRIPTION:Styles : tous\nHoraire à confirmer auprès du lieu.
 LOCATION:Le Chorus\, 144 avenue de Muret\, 31300 Toulouse
@@ -519,7 +530,7 @@ BEGIN:VEVENT
 SUMMARY:Blues Jam de la Toulouse Blues Society (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270204T200000
 DTEND;TZID=Europe/Paris:20270204T230000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:132fc2a64776cacea904e009c93db58709b989e5
 DESCRIPTION:Styles : blues\, rock\nHoraire à confirmer auprès du lieu.
 LOCATION:Le Biergarten\, 18 allée des Champs Pinsons\, 31650 Saint-Orens-
@@ -530,7 +541,7 @@ BEGIN:VEVENT
 SUMMARY:La Jam de Betty Pop's\, scène ouverte (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270204T210000
 DTEND;TZID=Europe/Paris:20270205T000000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:4672fca477adf870332f43853ad23c93f889894e
 DESCRIPTION:Styles : funk\, tous\nPrix : gratuit\nHoraire à confirmer aup
  rès du lieu.
@@ -542,7 +553,7 @@ SUMMARY:Music'Halle Jam - "Les Ateliers de L'impro" [Musiques à improvise
  r]
 DTSTART;TZID=Europe/Paris:20270204T210000
 DTEND;TZID=Europe/Paris:20270204T230000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:91bcc0d02079b4f4803500d5789279098b3664b6
 DESCRIPTION:Styles : jazz
 LOCATION:Le Taquin\, 23 rue des Amidonniers\, 31000 Toulouse
@@ -553,7 +564,7 @@ BEGIN:VEVENT
 SUMMARY:Jazz session et scène ouverte (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270204T210000
 DTEND;TZID=Europe/Paris:20270205T000000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:2f2e1e0c0aca28e86bcf2e4604eeda445198ffdc
 DESCRIPTION:Styles : jazz\nHoraire à confirmer auprès du lieu.
 LOCATION:Ô Boudu Pont
@@ -562,7 +573,7 @@ BEGIN:VEVENT
 SUMMARY:SESILHA
 DTSTART;TZID=Europe/Paris:20270205T183000
 DTEND;TZID=Europe/Paris:20270205T223000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:5948dd38c94f13e2e69540787aaa5a8f8d69d49a
 DESCRIPTION:Styles : trad\, occitan
 LOCATION:COMDT\, 5 rue du Pont de Tounis\, 31000 Toulouse
@@ -572,7 +583,7 @@ BEGIN:VEVENT
 SUMMARY:Scène ouverte en deux parties
 DTSTART;TZID=Europe/Paris:20270206T180000
 DTEND;TZID=Europe/Paris:20270206T213000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:2acddeaa603c119740c8c0281bac33b01faf9d33
 DESCRIPTION:Styles : tous\nPrix : Gratuit\, réservation conseillée pour 
  chaque représentation
@@ -585,7 +596,7 @@ BEGIN:VEVENT
 SUMMARY:Jam session du dimanche (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270207T200000
 DTEND;TZID=Europe/Paris:20270207T230000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:c49fea8d7ca302c266c77a6de405d0117220c0c7
 DESCRIPTION:Styles : tous\nHoraire à confirmer auprès du lieu.
 LOCATION:Pirouette\, 1 rue Marthe Varsi\, 31300 Toulouse
@@ -594,7 +605,7 @@ BEGIN:VEVENT
 SUMMARY:Scène ouverte du dimanche (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270207T200000
 DTEND;TZID=Europe/Paris:20270207T230000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:4d53114aa1b8750e0e56d44fa981c2f656c4a32e
 DESCRIPTION:Styles : tous\nHoraire à confirmer auprès du lieu.
 LOCATION:Ô Bohem\, 138 grande rue Saint-Michel\, 31000 Toulouse
@@ -603,7 +614,7 @@ BEGIN:VEVENT
 SUMMARY:Jam\, scène ouverte tous styles (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270210T203000
 DTEND;TZID=Europe/Paris:20270210T233000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:3efdce2226e1ca4525393bb0d63b66fbab161402
 DESCRIPTION:Styles : tous\nHoraire à confirmer auprès du lieu.
 LOCATION:Le Chorus\, 144 avenue de Muret\, 31300 Toulouse
@@ -613,7 +624,7 @@ BEGIN:VEVENT
 SUMMARY:Collectif FÔM\, jam en mixité choisie (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270210T210000
 DTEND;TZID=Europe/Paris:20270211T000000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:ba5676c2e7f5437572874e0a67bc3c75bb7279d1
 DESCRIPTION:Styles : tous\nPrix : gratuit\nHoraire à confirmer auprès du
   lieu.
@@ -624,7 +635,7 @@ BEGIN:VEVENT
 SUMMARY:Jam bluegrass (Bluegrassoulet) (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270211T193000
 DTEND;TZID=Europe/Paris:20270211T223000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:933e68a5ebc94b84bf701253250a3271d2ffd675
 DESCRIPTION:Styles : bluegrass\nHoraire à confirmer auprès du lieu.
 LOCATION:Kalimera\, 15 rue de Toul\, 31000 Toulouse
@@ -635,7 +646,7 @@ BEGIN:VEVENT
 SUMMARY:La Jam de Betty Pop's\, scène ouverte (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270211T210000
 DTEND;TZID=Europe/Paris:20270212T000000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:81c20ec0af6591703c5b6c3bee2dd3a64b5f34f2
 DESCRIPTION:Styles : funk\, tous\nPrix : gratuit\nHoraire à confirmer aup
  rès du lieu.
@@ -646,7 +657,7 @@ BEGIN:VEVENT
 SUMMARY:Jazz session et scène ouverte (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270211T210000
 DTEND;TZID=Europe/Paris:20270212T000000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:afc997e278635fd3320e67892512e22a4cc724f2
 DESCRIPTION:Styles : jazz\nHoraire à confirmer auprès du lieu.
 LOCATION:Ô Boudu Pont
@@ -655,7 +666,7 @@ BEGIN:VEVENT
 SUMMARY:Jam session du dimanche (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270214T200000
 DTEND;TZID=Europe/Paris:20270214T230000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:625f8872001742dd763e834c08ba72f3eec641b5
 DESCRIPTION:Styles : tous\nHoraire à confirmer auprès du lieu.
 LOCATION:Pirouette\, 1 rue Marthe Varsi\, 31300 Toulouse
@@ -664,7 +675,7 @@ BEGIN:VEVENT
 SUMMARY:Scène ouverte du dimanche (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270214T200000
 DTEND;TZID=Europe/Paris:20270214T230000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:695afd1c06c93a50917f402a57e68568a9bab95c
 DESCRIPTION:Styles : tous\nHoraire à confirmer auprès du lieu.
 LOCATION:Ô Bohem\, 138 grande rue Saint-Michel\, 31000 Toulouse
@@ -673,10 +684,30 @@ BEGIN:VEVENT
 SUMMARY:Jam\, scène ouverte tous styles (horaire à confirmer)
 DTSTART;TZID=Europe/Paris:20270217T203000
 DTEND;TZID=Europe/Paris:20270217T233000
-DTSTAMP:20261219T100931Z
+DTSTAMP:20261220T101445Z
 UID:388583867deaec27e6be2251461a8b4558ef3bfb
 DESCRIPTION:Styles : tous\nHoraire à confirmer auprès du lieu.
 LOCATION:Le Chorus\, 144 avenue de Muret\, 31300 Toulouse
 URL:https://allevents.in/toulouse/jam-sc%C3%A8ne-ouverte/200030830083532
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:La Jam de Betty Pop's\, scène ouverte (horaire à confirmer)
+DTSTART;TZID=Europe/Paris:20270218T210000
+DTEND;TZID=Europe/Paris:20270219T000000
+DTSTAMP:20261220T101445Z
+UID:2d244a4103cabdf4f3f4e55b699476eb69efad54
+DESCRIPTION:Styles : funk\, tous\nPrix : gratuit\nHoraire à confirmer aup
+ rès du lieu.
+LOCATION:Betty Pop's\, 2 place du Ravelin\, 31300 Toulouse
+URL:https://bettypops.fr/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jazz session et scène ouverte (horaire à confirmer)
+DTSTART;TZID=Europe/Paris:20270218T210000
+DTEND;TZID=Europe/Paris:20270219T000000
+DTSTAMP:20261220T101445Z
+UID:0e65c83f54e4e5eb7ac0f6a4ee9825ae261f357e
+DESCRIPTION:Styles : jazz\nHoraire à confirmer auprès du lieu.
+LOCATION:Ô Boudu Pont
 END:VEVENT
 END:VCALENDAR

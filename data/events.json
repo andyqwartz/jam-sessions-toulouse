@@ -178,6 +178,23 @@
   "confirme": false
  },
  {
+  "id": "745b378cb1a351f57022754529dae330d11c623f",
+  "titre": "Sesilha, session occitane acoustique",
+  "debut": "2027-01-01T18:30:00+01:00",
+  "fin": null,
+  "lieu": "COMDT",
+  "adresse": "5 rue du Pont de Tounis, 31000 Toulouse",
+  "styles": [
+   "trad",
+   "occitan"
+  ],
+  "type": "session_trad",
+  "prix": "gratuit",
+  "url": "https://www.comdt.org/evenement/sesilha/",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
   "id": "058479751e69afc0808db2521e88cd49a46a1010",
   "titre": "Jam session du dimanche",
   "debut": "2027-01-03T20:00:00+01:00",
@@ -1001,6 +1018,39 @@
   "type": "jam",
   "prix": null,
   "url": "https://allevents.in/toulouse/jam-sc%C3%A8ne-ouverte/200030830083532",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "2d244a4103cabdf4f3f4e55b699476eb69efad54",
+  "titre": "La Jam de Betty Pop's, scène ouverte",
+  "debut": "2027-02-18T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Betty Pop's",
+  "adresse": "2 place du Ravelin, 31300 Toulouse",
+  "styles": [
+   "funk",
+   "tous"
+  ],
+  "type": "jam",
+  "prix": "gratuit",
+  "url": "https://bettypops.fr/",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "0e65c83f54e4e5eb7ac0f6a4ee9825ae261f357e",
+  "titre": "Jazz session et scène ouverte",
+  "debut": "2027-02-18T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Ô Boudu Pont",
+  "adresse": null,
+  "styles": [
+   "jazz"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": null,
   "source": "recurrence",
   "confirme": false
  }
