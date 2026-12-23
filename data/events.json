@@ -1021,5 +1021,53 @@
   "url": null,
   "source": "recurrence",
   "confirme": false
+ },
+ {
+  "id": "1cce6607b9be16cadfcfe2fafc2ac28618cd5042",
+  "titre": "Jam session du dimanche",
+  "debut": "2027-02-21T20:00:00+01:00",
+  "fin": null,
+  "lieu": "Pirouette",
+  "adresse": "1 rue Marthe Varsi, 31300 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "9ada29d2799d1f0eb2b090c3d594d965989dfc2d",
+  "titre": "Scène ouverte du dimanche",
+  "debut": "2027-02-21T20:00:00+01:00",
+  "fin": null,
+  "lieu": "Ô Bohem",
+  "adresse": "138 grande rue Saint-Michel, 31000 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "scene_ouverte",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "4aa8f3d73762ab004bf248b61de67a698a4656a6",
+  "titre": "Nuit de la Pleine Lune, scène ouverte",
+  "debut": "2027-02-21T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Cave Poésie René Gouzenne",
+  "adresse": "71 rue du Taur, 31000 Toulouse",
+  "styles": [
+   "pluridisciplinaire"
+  ],
+  "type": "scene_ouverte",
+  "prix": "4 €",
+  "url": "https://www.cave-poesie.com/nuit-de-la-pleine-lune/",
+  "source": "recurrence",
+  "confirme": false
  }
 ]
