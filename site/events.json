@@ -1,21 +1,5 @@
 [
  {
-  "id": "094e6015b2d88b8ad00da30dd6123190c0827421",
-  "titre": "Jam, scène ouverte tous styles",
-  "debut": "2026-12-23T20:30:00+01:00",
-  "fin": null,
-  "lieu": "Le Chorus",
-  "adresse": "144 avenue de Muret, 31300 Toulouse",
-  "styles": [
-   "tous"
-  ],
-  "type": "jam",
-  "prix": null,
-  "url": "https://allevents.in/toulouse/jam-sc%C3%A8ne-ouverte/200030830083532",
-  "source": "recurrence",
-  "confirme": false
- },
- {
   "id": "75b15dae7470530949f1ee92e9f3afe51d38aa10",
   "titre": "La Jam de Betty Pop's, scène ouverte",
   "debut": "2026-12-24T21:00:00+01:00",
