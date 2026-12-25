@@ -1,54 +1,5 @@
 [
  {
-  "id": "75b15dae7470530949f1ee92e9f3afe51d38aa10",
-  "titre": "La Jam de Betty Pop's, scène ouverte",
-  "debut": "2026-12-24T21:00:00+01:00",
-  "fin": null,
-  "lieu": "Betty Pop's",
-  "adresse": "2 place du Ravelin, 31300 Toulouse",
-  "styles": [
-   "funk",
-   "tous"
-  ],
-  "type": "jam",
-  "prix": "gratuit",
-  "url": "https://bettypops.fr/",
-  "source": "recurrence",
-  "confirme": false
- },
- {
-  "id": "c6e2b3a5e75704d2bb1d6e66f5f4068778741126",
-  "titre": "Nuit de la Pleine Lune, scène ouverte",
-  "debut": "2026-12-24T21:00:00+01:00",
-  "fin": null,
-  "lieu": "Cave Poésie René Gouzenne",
-  "adresse": "71 rue du Taur, 31000 Toulouse",
-  "styles": [
-   "pluridisciplinaire"
-  ],
-  "type": "scene_ouverte",
-  "prix": "4 €",
-  "url": "https://www.cave-poesie.com/nuit-de-la-pleine-lune/",
-  "source": "recurrence",
-  "confirme": false
- },
- {
-  "id": "c16737f53792b2789c6b53069c14c5f252b2b484",
-  "titre": "Jazz session et scène ouverte",
-  "debut": "2026-12-24T21:00:00+01:00",
-  "fin": null,
-  "lieu": "Ô Boudu Pont",
-  "adresse": null,
-  "styles": [
-   "jazz"
-  ],
-  "type": "jam",
-  "prix": null,
-  "url": null,
-  "source": "recurrence",
-  "confirme": false
- },
- {
   "id": "193193c7a6cdd5dfdaff619a0e59819c318343f5",
   "titre": "Jam session du dimanche",
   "debut": "2026-12-27T20:00:00+01:00",
