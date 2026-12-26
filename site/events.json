@@ -1004,5 +1004,21 @@
   "url": "https://www.cave-poesie.com/nuit-de-la-pleine-lune/",
   "source": "recurrence",
   "confirme": false
+ },
+ {
+  "id": "5fdf7126536ebee95e2411163f9a3350af442ffe",
+  "titre": "Jam, scène ouverte tous styles",
+  "debut": "2027-02-24T20:30:00+01:00",
+  "fin": null,
+  "lieu": "Le Chorus",
+  "adresse": "144 avenue de Muret, 31300 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": "https://allevents.in/toulouse/jam-sc%C3%A8ne-ouverte/200030830083532",
+  "source": "recurrence",
+  "confirme": false
  }
 ]
