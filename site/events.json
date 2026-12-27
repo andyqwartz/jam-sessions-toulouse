@@ -1020,5 +1020,38 @@
   "url": "https://allevents.in/toulouse/jam-sc%C3%A8ne-ouverte/200030830083532",
   "source": "recurrence",
   "confirme": false
+ },
+ {
+  "id": "8c0e6aec8435a9485947f73edffc2f89a8376dd7",
+  "titre": "La Jam de Betty Pop's, scène ouverte",
+  "debut": "2027-02-25T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Betty Pop's",
+  "adresse": "2 place du Ravelin, 31300 Toulouse",
+  "styles": [
+   "funk",
+   "tous"
+  ],
+  "type": "jam",
+  "prix": "gratuit",
+  "url": "https://bettypops.fr/",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "29c18d1c0b3b9a57838cfd8868c2db9b232bba99",
+  "titre": "Jazz session et scène ouverte",
+  "debut": "2027-02-25T21:00:00+01:00",
+  "fin": null,
+  "lieu": "Ô Boudu Pont",
+  "adresse": null,
+  "styles": [
+   "jazz"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
  }
 ]
