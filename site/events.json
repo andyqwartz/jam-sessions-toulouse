@@ -1,37 +1,5 @@
 [
  {
-  "id": "193193c7a6cdd5dfdaff619a0e59819c318343f5",
-  "titre": "Jam session du dimanche",
-  "debut": "2026-12-27T20:00:00+01:00",
-  "fin": null,
-  "lieu": "Pirouette",
-  "adresse": "1 rue Marthe Varsi, 31300 Toulouse",
-  "styles": [
-   "tous"
-  ],
-  "type": "jam",
-  "prix": null,
-  "url": null,
-  "source": "recurrence",
-  "confirme": false
- },
- {
-  "id": "59899a20cdfd079c089fefd0a4ef02cc6389f9fd",
-  "titre": "Scène ouverte du dimanche",
-  "debut": "2026-12-27T20:00:00+01:00",
-  "fin": null,
-  "lieu": "Ô Bohem",
-  "adresse": "138 grande rue Saint-Michel, 31000 Toulouse",
-  "styles": [
-   "tous"
-  ],
-  "type": "scene_ouverte",
-  "prix": null,
-  "url": null,
-  "source": "recurrence",
-  "confirme": false
- },
- {
   "id": "006c0f9ff438626deb969f95bc2e429adb5e9632",
   "titre": "Jam, scène ouverte tous styles",
   "debut": "2026-12-30T20:30:00+01:00",
