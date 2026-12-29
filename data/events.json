@@ -49,23 +49,6 @@
   "confirme": false
  },
  {
-  "id": "745b378cb1a351f57022754529dae330d11c623f",
-  "titre": "Sesilha, session occitane acoustique",
-  "debut": "2027-01-01T18:30:00+01:00",
-  "fin": null,
-  "lieu": "COMDT",
-  "adresse": "5 rue du Pont de Tounis, 31000 Toulouse",
-  "styles": [
-   "trad",
-   "occitan"
-  ],
-  "type": "session_trad",
-  "prix": "gratuit",
-  "url": "https://www.comdt.org/evenement/sesilha/",
-  "source": "recurrence",
-  "confirme": false
- },
- {
   "id": "058479751e69afc0808db2521e88cd49a46a1010",
   "titre": "Jam session du dimanche",
   "debut": "2027-01-03T20:00:00+01:00",
@@ -988,6 +971,22 @@
   "url": "https://allevents.in/toulouse/jam-sc%C3%A8ne-ouverte/200030830083532",
   "source": "recurrence",
   "confirme": false
+ },
+ {
+  "id": "8e9e30063c77e9c516c6b982baf7be0033108cc5",
+  "titre": "Serada musicaire·as dançaire·as / Rencontre musicien·nes danseur·ses",
+  "debut": "2027-02-25T20:30:00+01:00",
+  "fin": "2027-02-25T23:30:00+01:00",
+  "lieu": "COMDT",
+  "adresse": "5 rue du Pont de Tounis, 31000 Toulouse",
+  "styles": [
+   "occitan"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": "https://www.comdt.org/evenement/serada-musicaire%c2%b7as-dancaire%c2%b7as-rencontres-musicien%c2%b7nes-danseur%c2%b7ses-2/",
+  "source": "comdt",
+  "confirme": true
  },
  {
   "id": "8c0e6aec8435a9485947f73edffc2f89a8376dd7",
