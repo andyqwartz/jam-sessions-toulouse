@@ -49,6 +49,23 @@
   "confirme": false
  },
  {
+  "id": "745b378cb1a351f57022754529dae330d11c623f",
+  "titre": "Sesilha, session occitane acoustique",
+  "debut": "2027-01-01T18:30:00+01:00",
+  "fin": null,
+  "lieu": "COMDT",
+  "adresse": "5 rue du Pont de Tounis, 31000 Toulouse",
+  "styles": [
+   "trad",
+   "occitan"
+  ],
+  "type": "session_trad",
+  "prix": "gratuit",
+  "url": "https://www.comdt.org/evenement/sesilha/",
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
   "id": "058479751e69afc0808db2521e88cd49a46a1010",
   "titre": "Jam session du dimanche",
   "debut": "2027-01-03T20:00:00+01:00",
@@ -1016,6 +1033,38 @@
    "jazz"
   ],
   "type": "jam",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "9ac35fa71792ef1f49955a089369e428d55b492b",
+  "titre": "Jam session du dimanche",
+  "debut": "2027-02-28T20:00:00+01:00",
+  "fin": null,
+  "lieu": "Pirouette",
+  "adresse": "1 rue Marthe Varsi, 31300 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "jam",
+  "prix": null,
+  "url": null,
+  "source": "recurrence",
+  "confirme": false
+ },
+ {
+  "id": "e7727ea506bb9aadab3c0529b8bf2d48e5085faf",
+  "titre": "Scène ouverte du dimanche",
+  "debut": "2027-02-28T20:00:00+01:00",
+  "fin": null,
+  "lieu": "Ô Bohem",
+  "adresse": "138 grande rue Saint-Michel, 31000 Toulouse",
+  "styles": [
+   "tous"
+  ],
+  "type": "scene_ouverte",
   "prix": null,
   "url": null,
   "source": "recurrence",

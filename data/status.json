@@ -1,34 +1,34 @@
 {
- "mis_a_jour": "2026-12-29T13:44:17+01:00",
+ "mis_a_jour": "2026-12-30T12:58:22+01:00",
  "sources": {
   "ods_haute_garonne": {
-   "passage": "2026-12-29T13:44:17+01:00",
+   "passage": "2026-12-30T12:58:22+01:00",
    "nb": 0,
    "erreur": null
   },
   "openagenda": {
-   "passage": "2026-12-29T13:44:19+01:00",
+   "passage": "2026-12-30T12:58:24+01:00",
    "nb": 4,
    "erreur": null
   },
   "taquin": {
-   "passage": "2026-12-29T13:44:34+01:00",
+   "passage": "2026-12-30T12:58:38+01:00",
    "nb": 4,
    "erreur": null
   },
   "metropole": {
-   "passage": "2026-12-29T13:44:35+01:00",
+   "passage": "2026-12-30T12:58:41+01:00",
    "nb": 4,
    "erreur": null
   },
   "comdt": {
-   "passage": "2026-12-29T13:45:23+01:00",
+   "passage": "2026-12-30T12:59:35+01:00",
    "nb": 5,
-   "erreur": null
+   "erreur": "ReadTimeout: HTTPSConnectionPool(host='www.comdt.org', port=443): Read timed out. (read timeout=30)"
   },
   "recurrence": {
-   "passage": "2026-12-29T13:45:27+01:00",
-   "nb": 50,
+   "passage": "2026-12-30T13:00:06+01:00",
+   "nb": 53,
    "erreur": null
   }
  }
