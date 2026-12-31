@@ -1,21 +1,5 @@
 [
  {
-  "id": "006c0f9ff438626deb969f95bc2e429adb5e9632",
-  "titre": "Jam, scène ouverte tous styles",
-  "debut": "2026-12-30T20:30:00+01:00",
-  "fin": null,
-  "lieu": "Le Chorus",
-  "adresse": "144 avenue de Muret, 31300 Toulouse",
-  "styles": [
-   "tous"
-  ],
-  "type": "jam",
-  "prix": null,
-  "url": "https://allevents.in/toulouse/jam-sc%C3%A8ne-ouverte/200030830083532",
-  "source": "recurrence",
-  "confirme": false
- },
- {
   "id": "5bc7d5572422fb9c783784f194e41456459c2e37",
   "titre": "La Jam de Betty Pop's, scène ouverte",
   "debut": "2026-12-31T21:00:00+01:00",
@@ -45,23 +29,6 @@
   "type": "jam",
   "prix": null,
   "url": null,
-  "source": "recurrence",
-  "confirme": false
- },
- {
-  "id": "745b378cb1a351f57022754529dae330d11c623f",
-  "titre": "Sesilha, session occitane acoustique",
-  "debut": "2027-01-01T18:30:00+01:00",
-  "fin": null,
-  "lieu": "COMDT",
-  "adresse": "5 rue du Pont de Tounis, 31000 Toulouse",
-  "styles": [
-   "trad",
-   "occitan"
-  ],
-  "type": "session_trad",
-  "prix": "gratuit",
-  "url": "https://www.comdt.org/evenement/sesilha/",
   "source": "recurrence",
   "confirme": false
  },
