@@ -1,38 +1,5 @@
 [
  {
-  "id": "5bc7d5572422fb9c783784f194e41456459c2e37",
-  "titre": "La Jam de Betty Pop's, scène ouverte",
-  "debut": "2026-12-31T21:00:00+01:00",
-  "fin": null,
-  "lieu": "Betty Pop's",
-  "adresse": "2 place du Ravelin, 31300 Toulouse",
-  "styles": [
-   "funk",
-   "tous"
-  ],
-  "type": "jam",
-  "prix": "gratuit",
-  "url": "https://bettypops.fr/",
-  "source": "recurrence",
-  "confirme": false
- },
- {
-  "id": "edde174f8f45427e21d3c0b486bf4e7cc03a555e",
-  "titre": "Jazz session et scène ouverte",
-  "debut": "2026-12-31T21:00:00+01:00",
-  "fin": null,
-  "lieu": "Ô Boudu Pont",
-  "adresse": null,
-  "styles": [
-   "jazz"
-  ],
-  "type": "jam",
-  "prix": null,
-  "url": null,
-  "source": "recurrence",
-  "confirme": false
- },
- {
   "id": "058479751e69afc0808db2521e88cd49a46a1010",
   "titre": "Jam session du dimanche",
   "debut": "2027-01-03T20:00:00+01:00",
